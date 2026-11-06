@@ -121,7 +121,7 @@ aria-controls="navbarScroll" className={Styles.mobileToggle}><i className={`fa-s
 {/* Login */}
 <Link to="/login" className={`d-none d-md-flex gap-md-1 align-items-center ${Styles.cartItems}`}>
 <i className={`fa-regular fa-circle-user ${Styles.login}`}></i>
-<small className={Styles.loginVal}>Log</small>
+<small className={Styles.loginVal}>Login</small>
 </Link>
 {/* Wishlist */
 }<Link to="/wishlist" className={`d-none gap-lg-1 d-lg-flex align-items-center position-relative ${Styles.cartItems}`}>
