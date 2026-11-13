@@ -1,0 +1,363 @@
+
+/* Main Section */
+
+.FAQSection {
+    width: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* FAQ Header */
+
+.FAQHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.FAQHeader h2 {
+    font-size: 27px;
+    font-weight: 700;
+    color: #222;
+    margin-bottom: 6px;
+}
+
+.FAQHeader p {
+    color: #777;
+    font-size: 14px;
+    margin: 0;
+}
+
+/* View All FAQs */
+
+.ViewAllFAQs {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    flex-shrink: 0;
+    border: none;
+    background: transparent;
+    color: #f4511e;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+
+.FAQItem:only-of-type {
+    grid-column: 1 / -1;
+}
+
+.ViewAllFAQs:hover {
+    color: #c83b10;
+}
+
+/* Category Group */
+
+.FAQCategoryGroup {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px 20px;
+    align-items: start;
+}
+
+/* Category Title */
+
+.CategoryTitle {
+    font-size: 17px;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 12px;
+    grid-column: 1 / -1;
+}
+
+/* FAQ Item */
+
+.FAQItem {
+    width: 100%;
+    margin: 0;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    background-color: #fff;
+    overflow: hidden;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.FAQItem:hover {
+    border-color: #f4b49e;
+}
+
+.ActiveFAQ {
+    border-color: #f4511e;
+    box-shadow: 0 3px 12px rgba(244, 81, 30, 0.08);
+}
+
+/* Question Button */
+
+.QuestionButton {
+    width: 100%;
+    min-height: 62px;
+    padding: 16px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    border: none;
+    background: transparent;
+    text-align: left;
+    color: #222;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.QuestionButton span {
+    overflow-wrap: anywhere;
+}
+
+.QuestionIcon {
+    color: #f4511e;
+    font-size: 15px;
+    flex-shrink: 0;
+}
+
+/* Answer Animation */
+
+.Answer {
+    display: grid;
+    grid-template-rows: 0fr;
+    border-top: 0 solid #f1f1f1;
+    transition: grid-template-rows 0.4s ease, border-width 0.4s ease;
+}
+
+.AnswerInner {
+    min-height: 0;
+    overflow: hidden;
+}
+
+.Answer p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 0;
+    padding: 0 20px;
+    transition: padding 0.4s ease;
+}
+
+.ShowAnswer {
+    grid-template-rows: 1fr;
+    border-top-width: 1px;
+}
+
+.ShowAnswer p {
+    padding: 10px 20px 15px;
+}
+
+/* No Search Results */
+
+.NoResults {
+    grid-column: 1 / -1;
+    padding: 40px 15px;
+    text-align: center;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    background-color: #fff;
+}
+
+.NoResults i {
+    font-size: 28px;
+    color: #f4511e;
+    margin-bottom: 12px;
+}
+
+.NoResults h4 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 7px;
+}
+
+.NoResults p {
+    font-size: 14px;
+    color: #777;
+    margin: 0;
+}
+
+/* Laptop */
+
+@media (max-width: 1199.98px) {
+
+    .FAQSection {
+        padding: 20px;
+    }
+
+    .FAQCategoryGroup {
+        gap: 14px 16px;
+    }
+
+}
+
+/* Tablet */
+
+@media (max-width: 991.98px) {
+
+    .FAQSection {
+        padding: 15px;
+    }
+
+    .FAQHeader h2 {
+        font-size: 24px;
+    }
+
+    .FAQCategoryGroup {
+        gap: 12px;
+    }
+
+    .QuestionButton {
+        min-height: 58px;
+        padding: 14px 15px;
+        font-size: 14px;
+        gap: 10px;
+    }
+
+    .Answer p {
+        font-size: 13px;
+    }
+
+}
+
+/* Mobile */
+
+@media (max-width: 767.98px) {
+
+    .FAQSection {
+        padding: 15px 12px;
+    }
+
+    .FAQHeader {
+        align-items: flex-start;
+        gap: 10px;
+        margin-bottom: 18px;
+    }
+
+    .FAQHeader h2 {
+        font-size: 21px;
+    }
+
+    .FAQHeader p {
+        font-size: 12px;
+    }
+
+    .ViewAllFAQs {
+        font-size: 12px;
+        gap: 4px;
+        margin-top: 4px;
+    }
+
+    .FAQCategoryGroup {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .CategoryTitle {
+        font-size: 15px;
+        margin-bottom: 5px;
+    }
+
+    .QuestionButton {
+        min-height: 55px;
+        padding: 13px 15px;
+        font-size: 13px;
+    }
+
+    .QuestionIcon {
+        font-size: 13px;
+    }
+
+    .Answer p {
+        font-size: 12px;
+        line-height: 1.6;
+    }
+
+    .ShowAnswer p {
+        padding: 10px 15px 13px;
+    }
+
+    .NoResults {
+        padding: 30px 12px;
+    }
+
+}
+
+/* Small Mobile */
+
+@media (max-width: 480px) {
+
+    .FAQSection {
+        padding: 0 10px;
+    }
+
+    .FAQHeader {
+        gap: 6px;
+    }
+
+    .FAQHeader h2 {
+        font-size: 19px;
+    }
+
+    .FAQHeader p {
+        font-size: 11px;
+    }
+
+    .ViewAllFAQs {
+        font-size: 11px;
+    }
+
+    .QuestionButton {
+        min-height: 52px;
+        padding: 12px;
+        font-size: 12px;
+        gap: 8px;
+    }
+
+    .Answer p {
+        font-size: 11px;
+    }
+
+    .ShowAnswer p {
+        padding: 9px 12px 12px;
+    }
+
+}
+
+/* Extra Small Mobile */
+
+@media (max-width: 350px) {
+
+    .FAQHeader h2 {
+        font-size: 17px;
+        margin-bottom: 2px;
+    }
+
+    .FAQHeader p {
+        font-size: 10px;
+    }
+
+    .ViewAllFAQs {
+        font-size: 10px;
+    }
+
+    .QuestionButton {
+        font-size: 11px;
+    }
+
+    .FAQCategoryGroup{
+        gap: 8px;
+    }
+
+    .FAQSection{
+        padding: 0px 8px;
+    }
+}

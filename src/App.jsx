@@ -17,6 +17,7 @@ import Cart from "./pages/Cart";
 import Checkout from "./pages/Checkout";
 import OrderConfirm from "./pages/OrderConfirm";
 import TrackOrder from './pages/TrackOrder'
+import FAQ from "./pages/FAQPage";
 
 
 // Admin
@@ -57,6 +58,7 @@ return(
 <Route path="/Checkout" element={<Checkout />}></Route>
 <Route path="/OrderConfirm" element={<OrderConfirm />}></Route>
 <Route path="/TrackOrder" element={<TrackOrder/>}></Route>
+<Route path="/faqPage" element={<FAQ />}></Route>
 
 {/* Admin */}
 <Route path="/admin" element={<AdminLayout />}>

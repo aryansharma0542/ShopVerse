@@ -1,0 +1,106 @@
+
+.ContactSupport {
+    width: 100%;
+    padding: 45px 20px;
+    margin: 0px 0px 25px;
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+    background-color: #fff3ed;
+    border-radius: 12px;
+}
+
+.SupportIcon {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: #fff;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: #f4511e;
+    font-size: 25px;
+    margin-bottom: 18px;
+}
+
+.ContactSupport h2 {
+    font-size: 26px;
+    font-weight: 700;
+    color: #222;
+    margin-bottom: 10px;
+}
+
+.ContactSupport p {
+    font-size: 14px;
+    color: #777;
+    max-width: 500px;
+    line-height: 1.7;
+    margin-bottom: 22px;
+}
+
+.ContactButton {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 12px 25px;
+    border-radius: 6px;
+
+    background-color: #f4511e;
+    color: #fff;
+    text-decoration: none;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    transition: background-color 0.3s ease;
+}
+
+.ContactButton:hover {
+    background-color: #d93d0d;
+}
+
+/* Tablet */
+
+@media (max-width: 768px) {
+    .ContactSupport {
+        padding: 35px 18px;
+    }
+
+    .ContactSupport h2 {
+        font-size: 23px;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 480px) {
+    .ContactSupport {
+        padding: 30px 15px;
+    }
+
+    .SupportIcon {
+        width: 50px;
+        height: 50px;
+        font-size: 21px;
+    }
+
+    .ContactSupport h2 {
+        font-size: 20px;
+    }
+
+    .ContactSupport p {
+        font-size: 12px;
+    }
+
+    .ContactButton {
+        padding: 11px 20px;
+        font-size: 13px;
+    }
+}

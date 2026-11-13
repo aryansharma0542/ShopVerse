@@ -60,8 +60,8 @@ function Footer() {
                         <h4 className={Style.AllLabel}>Customer Services</h4>
 
                         <div className={Style.footerLinksOne}>
-                            <a href="">Contact Us</a>
-                            <a href="">FAQs</a>
+                            <Link to="/contact" href="">Contact Us</Link>
+                            <Link to="/faqPage">FAQs</Link>
                             <a href="">Shipping Policy</a>
                             <a href="">Track Order</a>
                             <a href="">Terms & Conditions</a>
