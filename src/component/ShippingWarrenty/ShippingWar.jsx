@@ -17,6 +17,8 @@ function ShippingWar() {
                                     src={policy.image}
                                     className={Styles.PolicyImage}
                                     alt={policy.heading}
+                                    loading="lazy"
+                                    decoding="async"
                                 />
                             </div>
 

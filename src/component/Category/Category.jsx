@@ -35,7 +35,7 @@ return (
 <Link to={`/shop/${(product.category)}`} className={Styles.CategoryCards}>
 <div className={`text-center ${Styles.cards}`}>
 <div className={`${Styles.cardImg} my-lg-0 mb-lg-1 mb-md-1 mb-lg-0`}>
-<img src={product.images} className={`${Styles.Images}`} alt={product.category}/>
+<img src={product.images} className={`${Styles.Images}`} alt={product.category} loading="lazy" decoding="async" />
 </div>
 <div>
 <h5 className={`${Styles.categoryProduct} mb-md-1 mb-lg-1`}>{product.category}</h5>

@@ -1,5 +1,5 @@
 import Carousel from 'react-bootstrap/Carousel';
-import ImageOne from '../../assets/6c86c8fc-71a2-49d6-81fe-db13fc8e8fca.png'
+import ImageOne from '../../assets/6c86c8fc-71a2-49d6-81fe-db13fc8e8fca.webp'
 import Styles from '../Banner/Banner.module.css';
 import { Link } from 'react-router-dom';
 
@@ -10,7 +10,7 @@ return(
 
 {/* First */}
 <Carousel.Item className={Styles.Caption}>
-<img src={ImageOne} className={Styles.BannerOne} alt="" />
+<img src={ImageOne} className={Styles.BannerOne} alt="" decoding="async" fetchPriority="high" />
 <Carousel.Caption className={Styles.BannerCaption}>
 <h4 className={`mb-lg-1 mb-md-1  mb-sm-1 mb-1  ${Styles.SummerSale}`}>SUMMER SALE</h4>
 <h2 className={`mb-lg-1 mb-1 mb-sm-2 mb-md-2 ${Styles.DiscountOff}`}>Get Up to <span className={Styles.highlight}>50% Off</span></h2>
@@ -23,7 +23,7 @@ return(
 
 {/* Second */}
 <Carousel.Item className={Styles.Caption}>
-<img src={ImageOne} className={Styles.BannerOne} alt="" />
+<img src={ImageOne} className={Styles.BannerOne} alt="" loading="lazy" decoding="async" />
 <Carousel.Caption className={Styles.BannerCaption}>
 <h4 className={`mb-lg-1 mb-sm-1 mb-1 mb-md-1 ${Styles.SummerSale}`}>SUMMER SALE</h4>
 <h2 className={`mb-lg-1 mb-sm-2 mb-1 mb-md-2 ${Styles.DiscountOff}`}>Get Up to <span className={Styles.highlight}>50% Off</span></h2>
@@ -36,7 +36,7 @@ return(
 
 {/* Third */}
 <Carousel.Item className={Styles.Caption}>  
-<img src={ImageOne} className={Styles.BannerOne} alt="" />
+<img src={ImageOne} className={Styles.BannerOne} alt="" loading="lazy" decoding="async" />
 <Carousel.Caption className={Styles.BannerCaption}>
 <h4 className={`mb-lg-1 mb-sm-1 mb-1 mb-md-1 ${Styles.SummerSale}`}>SUMMER SALE</h4>
 <h2 className={`mb-lg-1 mb-1 md-sm-2 mb-md-2 ${Styles.DiscountOff}`}>Get Up to <span className={Styles.highlight}>50% Off</span></h2>

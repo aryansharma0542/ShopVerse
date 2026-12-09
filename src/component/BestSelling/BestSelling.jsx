@@ -4,7 +4,7 @@ import Row from 'react-bootstrap/Row';
 import Col from 'react-bootstrap/Col';
 import { AllProducts } from '../../data';
 import { Link } from 'react-router-dom';
-import { useState, useContext } from 'react';
+import { useState, useMemo, useContext } from 'react';
 import { CartContext } from '../../Context/CartContext';
 import { wishlistContext } from '../../Context/wishlistContext';
 
@@ -43,9 +43,9 @@ function Selling() {
     };
 
     // Best Selling Products
-    const BestSellingProduct = AllProducts.filter(
+    const BestSellingProduct = useMemo(() => AllProducts.filter(
         (item) => item.tag === "bestSelling"
-    );
+    ), []);
 
     // View All Products
     const start = 0;
@@ -158,6 +158,8 @@ function Selling() {
                                                 src={product.image}
                                                 className={Style.productImages}
                                                 alt={product.productName}
+                                                loading="lazy"
+                                                decoding="async"
                                             />
 
                                         </div>

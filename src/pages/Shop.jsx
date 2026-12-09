@@ -4,7 +4,7 @@ import { Products } from '../data';
 import ShopBanner from '../Shops/ShopBanner/ShopBanner';
 import ShopProducts from '../Shops/ShopProducts/ShopProducts';
 import ShopSideBar from '../Shops/ShopSideBar/ShopSideBar';
-import { useEffect , useState } from 'react';
+import { useEffect , useMemo , useState } from 'react';
 import { AllProducts } from '../data';
 import { useParams } from 'react-router-dom';
 import Style from './Shop.module.css'
@@ -31,6 +31,7 @@ SetSelectedCategory("");
 }, [category]);
 // Part 2 
 const maxPrice = 5000;
+const SortedProducts = useMemo(() => {
 const normalizedSearch = search.trim().toLowerCase();
 const filteredProducts = AllProducts.filter((product) => {
 const matchesSearch =
@@ -46,14 +47,15 @@ const matchesSearch =
 
   return matchesSearch && matchesCategory && matchesBrand && matchesPrice;
 });
-const SortedProducts = [...filteredProducts].sort((a , b) => {
+return [...filteredProducts].sort((a , b) => {
 if(sortOrder === "lowToHigh"){
 return a.price - b.price;
 }else if(sortOrder === "highToLow") {
   return b.price - a.price;
 }
 return 0;
-})
+});
+}, [search, selectedCategory, selectedBrand, MinPrice, sortOrder]);
 return(
 <>
 <ShopBanner />

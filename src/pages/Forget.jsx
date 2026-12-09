@@ -1,7 +1,7 @@
 import Style from './Forget.module.css';
 import Row from 'react-bootstrap/Row';
 import Col from 'react-bootstrap/Col';
-import ImageOne from '../assets/1624bd56-2b6c-4d27-8933-7f3491fc9d2c (1).png'
+import ImageOne from '../assets/1624bd56-2b6c-4d27-8933-7f3491fc9d2c (1).webp'
 import { Link } from 'react-router-dom';
 import LeftPanel from '../component/LeftPanel/LeftPanel';
 
@@ -22,7 +22,7 @@ description={<>Don't worry! It happens to everyone. Enter your email and we'll h
   <div className={`${Style.Wrapper} p-lg-3 d-flex align-items-center`}>
 <div className={`${Style.Card} bg-light  p-lg-4`}>
     <div className={`${Style.logo} d-flex mb-lg-1 align-items-center justify-content-center`}>
-        <img src={ImageOne} className={`${Style.ImageOne}`}  alt="" />
+        <img src={ImageOne} className={`${Style.ImageOne}`} alt="" decoding="async" />
     </div> 
     <div className="text-center">
 <h2 className={`${Style.ForgetAccount} fw-bold mb-lg-2`}>Forget Password</h2>

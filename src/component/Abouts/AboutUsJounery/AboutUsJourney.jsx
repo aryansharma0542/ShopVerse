@@ -1,7 +1,7 @@
 import Style from '../AboutUsJounery/AboutUsJourney.module.css'
 import Row from 'react-bootstrap/Row';
 import Col from 'react-bootstrap/Col';
-import ImageTwo from '../../../assets/51f00fb9-4caa-416b-b2ea-0213e567132c.png'
+import ImageTwo from '../../../assets/51f00fb9-4caa-416b-b2ea-0213e567132c.webp'
 
 function AboutUsJourney(){
     return(
@@ -10,7 +10,7 @@ function AboutUsJourney(){
 <Col lg={12} className='px-0 mx-0'>
 <div className="position-relative">
 <div className={`${Style.Capital} overflow-hidden px-0 mx-0`}>
-<img src={ImageTwo} className={`${Style.PartOfJourney} overflow-hidden px-0 mx-0`}  alt="" />
+<img src={ImageTwo} className={`${Style.PartOfJourney} overflow-hidden px-0 mx-0`} alt="" loading="lazy" decoding="async" />
 </div>
 <div className={`${Style.ContentBox} text-center text-lg-start`}>
 <h1 className={Style.Journey}>Be a Part of Our Journey</h1>

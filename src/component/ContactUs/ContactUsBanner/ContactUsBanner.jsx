@@ -1,7 +1,7 @@
 import Style from '../ContactUsBanner/ContactUsBanner.module.css'
 import Row from 'react-bootstrap/Row';
 import Col from 'react-bootstrap/Col';
-import ImageOne from '../../../assets/3c4f7905-fd32-4bff-9f40-472ae2dbe0f8 (1).png'
+import ImageOne from '../../../assets/3c4f7905-fd32-4bff-9f40-472ae2dbe0f8 (1).webp'
 
 function ContactUsBanner(){
     return(
@@ -15,7 +15,7 @@ Contact Us
 <Col md={12} className='px-0 mx-0'>
 <div className='position-relative'>
 <div  className={Style.ContactImageBanner}>
-    <img src={ImageOne} className={Style.ImageOne} alt="" />
+    <img src={ImageOne} className={Style.ImageOne} alt="" decoding="async" fetchPriority="high" />
 </div>
 <div className={`${Style.ContactImageBannerContent} p-lg-4`}>
 <span className={`${Style.ContactUs} mb-lg-2`}>Contact Us</span>

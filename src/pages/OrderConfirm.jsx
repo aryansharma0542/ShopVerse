@@ -88,7 +88,7 @@ function OrderConfirm(){
     <h5 className={`mb-lg-0 mb-0 pb-lg-3 mb-md-0 py-md-3 pt-0 ${Style.ItemsOrder}`}>Items in this demo order</h5>
 {cart.map((item) => (
 <div className={Style.ProductDetails}>
-        <img src={item.image} alt="" />
+        <img src={item.image} alt="" loading="lazy" decoding="async" />
  <div className={Style.OrderItemDetails}>
     <h5 className='mb-lg-1'>{item.productName}</h5>
            <p>

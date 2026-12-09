@@ -88,7 +88,7 @@ display: inline-block;
 }
 
 .SecondBackImgOne{
-background: url(../../assets/9ebc3660-bb7c-4f88-a8ec-402a302e4234.png);
+background: url(../../assets/9ebc3660-bb7c-4f88-a8ec-402a302e4234.webp);
 background-repeat: no-repeat;
 background-size: cover;
 border-radius: 10px;
@@ -97,7 +97,7 @@ background-position: center;
 }
 
 .SecondBackImgTwo{
-background: url(../../assets/397ac284-dc49-4dff-9a9a-4bda8dd5fd65.png);
+background: url(../../assets/397ac284-dc49-4dff-9a9a-4bda8dd5fd65.webp);
 background-repeat: no-repeat;
 background-size: cover;
 background-position: center;
@@ -106,7 +106,7 @@ height: 100%;
 }
 
 .SecondBackImgThree{
-background: url(../../assets/f9173911-ccb7-424a-98c4-8ac6db34bfa2.png);
+background: url(../../assets/f9173911-ccb7-424a-98c4-8ac6db34bfa2.webp);
 background-repeat: no-repeat;
 background-size: cover;
 background-position: center;

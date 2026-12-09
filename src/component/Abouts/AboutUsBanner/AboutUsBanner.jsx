@@ -1,5 +1,5 @@
 import Style from '../AboutUsBanner/AboutUsBanner.module.css';
-import ImageOne from '../../../assets/537fe279-48fe-4c2f-a1de-fd3c48650665.png'
+import ImageOne from '../../../assets/537fe279-48fe-4c2f-a1de-fd3c48650665.webp'
 import Row from 'react-bootstrap/Row';
 import Col from 'react-bootstrap/Col';
 
@@ -9,7 +9,7 @@ function AboutUsBanner(){
 <Col lg={12} className=''>
 <div className={`position-relative ${Style.AboutUsBannerContainer}`}>
 <div className=''>
-<img src={ImageOne} className={Style.AboutImage} alt="" />
+<img src={ImageOne} className={Style.AboutImage} alt="" decoding="async" fetchPriority="high" />
 </div>
 <div className={Style.ContentAbout}>
 <h4 className= {` ${Style.AboutShopVerse} mb-1 mb-md-1`}>About ShopVerse</h4>

@@ -3,7 +3,7 @@ import Row from 'react-bootstrap/Row';
 import Col from 'react-bootstrap/Col';
 import { AllProducts } from '../../data';
 import { Link } from 'react-router-dom';
-import { useState } from 'react';
+import { useMemo, useState } from 'react';
 import { useContext } from 'react';
 import { CartContext } from '../../Context/CartContext';
 import { wishlistContext } from '../../Context/wishlistContext';
@@ -32,7 +32,7 @@ payload : product
 })
 }}
 
-const NewArrivalProducts = AllProducts.filter((items) => items.tag === "NewArrivals");  // New Arrivals Products 
+const NewArrivalProducts = useMemo(() => AllProducts.filter((items) => items.tag === "NewArrivals"), []);  // New Arrivals Products 
 let start = 0;
 const [end , setEnd] = useState(6);   
 const handleCategory = () =>{ 
@@ -68,7 +68,7 @@ handleWhislist(product);
 }} type="button" className={Style.WishlistBtn}>
 <i className={`fa-heart ${wishlist.some((item) => item.id === product.id) ? `fa-solid ${Style.activeHeart}` : "fa-regular"}`}></i>
 </button>
-<img src={product.image} className={Style.productImages} alt="" />
+<img src={product.image} className={Style.productImages} alt="" loading="lazy" decoding="async" />
 </div>
 <div className={`${Style.Caption} px-0`}>
 <h4 className={`mt-md-1 mt-1 mb-1 mb-md-0 ${Style.productName}`}>{product.productName}</h4>

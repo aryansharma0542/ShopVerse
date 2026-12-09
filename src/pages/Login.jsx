@@ -1,8 +1,8 @@
 import Style from './Login.module.css'
 import Row from 'react-bootstrap/Row';
 import Col from 'react-bootstrap/Col';
-import ImageOne from '../assets/1624bd56-2b6c-4d27-8933-7f3491fc9d2c.png'
-import BannerImage from '../assets/928053bf-997d-42ef-9f17-7d653d7c579e.png'
+import ImageOne from '../assets/1624bd56-2b6c-4d27-8933-7f3491fc9d2c.webp'
+import BannerImage from '../assets/928053bf-997d-42ef-9f17-7d653d7c579e.webp'
 import { Link } from 'react-router-dom';
 
 import { useState } from 'react';

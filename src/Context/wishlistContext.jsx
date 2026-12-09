@@ -1,4 +1,4 @@
-import { useReducer , useEffect, createContext} from "react";
+import { useReducer , useEffect, useMemo, createContext} from "react";
 export const wishlistContext = createContext();
 function WishlistReducer( state , action){
 switch(action.type){
@@ -30,8 +30,9 @@ function WishlistPovider({children}){
 useEffect(() => {
     localStorage.setItem("wishlist", JSON.stringify(wishlist));
 }, [wishlist]);
+    const value = useMemo(() => ({wishlist , dispatch}), [wishlist]);
     return(
-<wishlistContext.Provider value={{wishlist , dispatch}}>
+<wishlistContext.Provider value={value}>
     {children}
 </wishlistContext.Provider>
     )

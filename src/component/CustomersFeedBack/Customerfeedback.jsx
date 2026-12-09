@@ -62,7 +62,7 @@ slidesPerView: 4,
 {blogData.map((blog, index) => (
 <SwiperSlide key={index}>
 <div className={`${Style.blogCard} d-flex d-md-block text-center d-lg-flex`}>
-<img src={blog.image} className='mb-md-1 mb-lg-0' alt={blog.name} />
+<img src={blog.image} className='mb-md-1 mb-lg-0' alt={blog.name} loading="lazy" decoding="async" />
 <div className="ms-lg-2 text-md-center">
 <h4 className={`${Style.name} mb-md-0 mb-0 mb-lg-0`}>{blog.name}</h4>
 <p className={`${Style.ratingBox} mb-lg-0 mb-1 mb-md-0 d-flex justify-content-center  justify-content-md-center`}>

@@ -3,13 +3,13 @@ import Row from 'react-bootstrap/Row';
 import Col from 'react-bootstrap/Col';
 import { Link } from 'react-router-dom';
 
-import ImageOne from '../../assets/1624bd56-2b6c-4d27-8933-7f3491fc9d2c (1).png';
-import ImageTwo from '../../assets/a8a45d56-7da3-4bc6-a850-9eeb93a00132.png';
-import ImageThree from '../../assets/5c42ec84-01ed-4169-b1d2-350dbc3b3dff.png';
-import ImageFour from '../../assets/75ef6510-3e66-4509-bc1f-efd7ecc7d0a0.png';
-import ImageFive from '../../assets/75ef6510-3e66-4509-bc1f-efd7ecc7d0a0 (1).png';
-import ImageSix from '../../assets/1fba7020-8dfa-4b19-83d7-e6c219f39f63.png';
-import ImageSeven from '../../assets/7b7c8b3a-9079-446a-81b4-2f9b3b9b394a.png';
+import ImageOne from '../../assets/1624bd56-2b6c-4d27-8933-7f3491fc9d2c (1).webp';
+import ImageTwo from '../../assets/a8a45d56-7da3-4bc6-a850-9eeb93a00132.webp';
+import ImageThree from '../../assets/5c42ec84-01ed-4169-b1d2-350dbc3b3dff.webp';
+import ImageFour from '../../assets/75ef6510-3e66-4509-bc1f-efd7ecc7d0a0.webp';
+import ImageFive from '../../assets/75ef6510-3e66-4509-bc1f-efd7ecc7d0a0 (1).webp';
+import ImageSix from '../../assets/1fba7020-8dfa-4b19-83d7-e6c219f39f63.webp';
+import ImageSeven from '../../assets/7b7c8b3a-9079-446a-81b4-2f9b3b9b394a.webp';
 
 function Footer() {
     return (
@@ -23,7 +23,7 @@ function Footer() {
                     <Col xs={12} md={4} lg={2}>
                         <div className={Style.BrandSection}>
 
-                            <img src={ImageOne} className={`mb-0  mb-lg-0 ${Style.ImageOne}`} alt="ShopVerse" />
+                            <img src={ImageOne} className={`mb-0  mb-lg-0 ${Style.ImageOne}`} alt="ShopVerse" loading="lazy" decoding="async" />
 
                             <p className={`mb-1 ${Style.Para}`}>
                                 Your non-stop destination for quality products
@@ -104,12 +104,12 @@ function Footer() {
                         </h4>
 
                         <div className={Style.PaymentMethods}>
-                            <img src={ImageTwo} alt="Visa" />
-                            <img src={ImageThree} alt="Mastercard" />
-                            <img src={ImageFour} alt="American Express" />
-                            <img src={ImageFive} alt="American Express" />
-                            <img src={ImageSix} alt="UPI" />
-                            <img src={ImageSeven} alt="PayPal" />
+                            <img src={ImageTwo} alt="Visa" loading="lazy" decoding="async" />
+                            <img src={ImageThree} alt="Mastercard" loading="lazy" decoding="async" />
+                            <img src={ImageFour} alt="American Express" loading="lazy" decoding="async" />
+                            <img src={ImageFive} alt="American Express" loading="lazy" decoding="async" />
+                            <img src={ImageSix} alt="UPI" loading="lazy" decoding="async" />
+                            <img src={ImageSeven} alt="PayPal" loading="lazy" decoding="async" />
                         </div>
 
                     </Col>

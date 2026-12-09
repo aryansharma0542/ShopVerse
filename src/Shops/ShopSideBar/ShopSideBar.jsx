@@ -4,7 +4,7 @@ import Collapse from 'react-bootstrap/Collapse';
 import { useState} from 'react';
 import { Products } from '../../data';
 import { Brands } from '../../data';
-import ImageOne from '../../assets/1624bd56-2b6c-4d27-8933-7f3491fc9d2c.png'
+import ImageOne from '../../assets/1624bd56-2b6c-4d27-8933-7f3491fc9d2c.webp'
 
 
 

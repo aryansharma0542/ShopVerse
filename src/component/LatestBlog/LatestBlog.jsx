@@ -34,7 +34,7 @@ return (
 {/* Image */}
 <Col lg={5} md={5} className="p-0">
 <div className={Style.CardImages}>
-<img src={latestBlog.image} className={Style.BlogImages} alt={latestBlog.title}/>
+<img src={latestBlog.image} className={Style.BlogImages} alt={latestBlog.title} loading="lazy" decoding="async" />
 </div>
 </Col>
 {/* Content */}

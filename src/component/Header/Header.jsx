@@ -1,5 +1,5 @@
 import Styles from './Header.module.css';
-import ShopVerseLogo from '../../assets/1624bd56-2b6c-4d27-8933-7f3491fc9d2c.png';
+import ShopVerseLogo from '../../assets/1624bd56-2b6c-4d27-8933-7f3491fc9d2c.webp';
 import Dropdown from 'react-bootstrap/Dropdown';
 import Nav from 'react-bootstrap/Nav';
 import Navbar from 'react-bootstrap/Navbar';
@@ -7,7 +7,7 @@ import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { useState , useRef , useEffect } from 'react';
 import { useContext } from "react";
 import { CartContext } from "../../Context/CartContext";
-import CartImage from '../../assets/1624bd56-2b6c-4d27-8933-7f3491fc9d2c.png'
+import CartImage from '../../assets/1624bd56-2b6c-4d27-8933-7f3491fc9d2c.webp'
 import { SearchContext } from '../../Context/SearchContext';
 import { AllProducts } from '../../data';
 
@@ -75,7 +75,7 @@ Track order<i className={`fa-solid fa-chevron-down me-1 ${Styles.dropdown}`}></i
 aria-controls="navbarScroll" className={Styles.mobileToggle}><i className={`fa-solid fa-bars ${Styles.menuIcon}`}></i></Navbar.Toggle>
 </div>
 <div className="d-none d-lg-block">
-<img src={ShopVerseLogo}className={`${Styles.ShopVerselogoWidth}`}alt="ShopVerse Logo"/>
+<img src={ShopVerseLogo} className={`${Styles.ShopVerselogoWidth}`} alt="ShopVerse Logo" decoding="async" fetchPriority="high" />
 </div>
 <div className={`${Styles.AllCatInp} d-flex align-items-center`}>
 <Dropdown>
@@ -110,7 +110,7 @@ aria-controls="navbarScroll" className={Styles.mobileToggle}><i className={`fa-s
         navigate("/shop");
     }
 }}>
-    <img src={product.image} alt="" />
+    <img src={product.image} alt="" loading="lazy" decoding="async" />
     <span>{product.productName}</span></div>
     ))}
 </div>
@@ -138,7 +138,7 @@ aria-controls="navbarScroll" className={Styles.mobileToggle}><i className={`fa-s
 <>
 <div className={Styles.emptyCartWrapper}>
 <div className={`d-flex align-items-center justify-content-between ${Styles.emptyCartBorder}`}>
-<img src={ShopVerseLogo} className={Styles.cartImage} alt="ShopVerse" />
+<img src={ShopVerseLogo} className={Styles.cartImage} alt="ShopVerse" loading="lazy" decoding="async" />
 <button type="button" onClick={() => SetShowCart(false)} className={Styles.CloseCart} aria-label="Close cart">
 <i className="fa-solid fa-xmark" aria-hidden="true"></i>
 </button>
@@ -159,7 +159,7 @@ aria-controls="navbarScroll" className={Styles.mobileToggle}><i className={`fa-s
 <div className={`d-flex justify-content-between align-items-center pt-lg-2 px-0 pb-lg-2 ${Styles.Opencartlist}`}>
 <h5 className={ `mb-0 ${Styles.CartLength}`}>
 {/* <p className= {`${Styles.ShopVerse} mb-0 d-sm-none d-block d-lg-none`}>Shop<span className={Styles.verse}>Verse</span></p> */}
-<img src={CartImage} className={Styles.cartImageThree} alt=""/>
+<img src={CartImage} className={Styles.cartImageThree} alt="" loading="lazy" decoding="async" />
 <i className={`fa-solid fa-cart-shopping ${Styles.cart}`}></i>({cart.length})
 </h5>
 <button type="button" onClick={() => SetShowCart(false)} className={Styles.CloseCart} aria-label="Close cart">
@@ -171,7 +171,7 @@ aria-controls="navbarScroll" className={Styles.mobileToggle}><i className={`fa-s
 <div className={Styles.cartProducts}>
 {cart.map((item) => (
 <div key={item.id} className={Styles.cartProduct}>
-    <img src={item.image} alt={item.productName} />
+    <img src={item.image} alt={item.productName} loading="lazy" decoding="async" />
     <div className={Styles.CartInfo}>
         <h6>{item.productName}</h6>
         <div className='d-flex gap-2 align-items-center'>

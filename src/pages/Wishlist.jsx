@@ -136,6 +136,8 @@ function Wishlist() {
                                     src={product.image}
                                     className={Style.ProductImage}
                                     alt={product.productName}
+                                    loading="lazy"
+                                    decoding="async"
                                 />
 
                                 {/* Product Details */}

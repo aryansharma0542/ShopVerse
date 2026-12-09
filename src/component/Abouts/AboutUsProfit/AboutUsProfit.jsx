@@ -12,7 +12,7 @@ return(
 <Col lg={3} xs={6}  className='px-0' key={key}>
 <div className={` ${Style.ProfitCard} `}>
 <div className={Style.widthProfitCard}>
-<img src={items.image} className={Style.ProfitCardImage} alt="" />
+<img src={items.image} className={Style.ProfitCardImage} alt="" loading="lazy" decoding="async" />
 </div>
 <div className={Style.ProfitCardContent}>
 <h4 className={`mb-0 ${Style.Count}`}>{items.count}<span>{items.suffix}</span></h4>

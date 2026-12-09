@@ -1,36 +1,37 @@
+import { lazy, Suspense } from "react";
 import Header from "./component/Header/Header";
 import Footer from "./component/Footer/Footer";
 import { Routes , Route, useLocation } from "react-router-dom";
 import Home from "./pages/Home";
-import Shop from "./pages/Shop";
-import NewArrivals from "./pages/NewArrivals";
-import Contact from "./pages/Contact"
-import About from "./pages/About"
-import Deals from "./pages/Deal";
-import DetailPage from "./pages/ProductDetail";
-import Login from "./pages/Login";
-import SignUp from "./pages/SignUp";
-import Forget from "./pages/Forget";
-import Reset from "./pages/Reset";
-import Wishlist from "./pages/Wishlist";
-import Cart from "./pages/Cart";
-import Checkout from "./pages/Checkout";
-import OrderConfirm from "./pages/OrderConfirm";
-import TrackOrder from './pages/TrackOrder'
-import FAQ from "./pages/FAQPage";
 
+const Shop = lazy(() => import("./pages/Shop"));
+const NewArrivals = lazy(() => import("./pages/NewArrivals"));
+const Contact = lazy(() => import("./pages/Contact"));
+const About = lazy(() => import("./pages/About"));
+const Deals = lazy(() => import("./pages/Deal"));
+const DetailPage = lazy(() => import("./pages/ProductDetail"));
+const Login = lazy(() => import("./pages/Login"));
+const SignUp = lazy(() => import("./pages/SignUp"));
+const Forget = lazy(() => import("./pages/Forget"));
+const Reset = lazy(() => import("./pages/Reset"));
+const Wishlist = lazy(() => import("./pages/Wishlist"));
+const Cart = lazy(() => import("./pages/Cart"));
+const Checkout = lazy(() => import("./pages/Checkout"));
+const OrderConfirm = lazy(() => import("./pages/OrderConfirm"));
+const TrackOrder = lazy(() => import("./pages/TrackOrder"));
+const FAQ = lazy(() => import("./pages/FAQPage"));
 
 // Admin
-import AdminLayout from "./Admin/Components/AdminLayout/AdminLayout";
-import Orders from "./Admin/Pages/Orders/Orders";
-import Products from "./Admin/Pages/Products/Products";
-import Categories from "./Admin/Pages/Categories/Categories";
-import Customers from "./Admin/Pages/Customers/Customers";
-import Coupon from "./Admin/Pages/Coupon/Coupon";
-import Reviews from "./Admin/Pages/Reviews/Reviews";
-import Setting from "./Admin/Pages/Settings/Setting";
-import Reports from "./Admin/Pages/Reports/Reports";
-import Dashboard from "./Admin/Pages/Dashboard/Dashboard";
+const AdminLayout = lazy(() => import("./Admin/Components/AdminLayout/AdminLayout"));
+const Orders = lazy(() => import("./Admin/Pages/Orders/Orders"));
+const Products = lazy(() => import("./Admin/Pages/Products/Products"));
+const Categories = lazy(() => import("./Admin/Pages/Categories/Categories"));
+const Customers = lazy(() => import("./Admin/Pages/Customers/Customers"));
+const Coupon = lazy(() => import("./Admin/Pages/Coupon/Coupon"));
+const Reviews = lazy(() => import("./Admin/Pages/Reviews/Reviews"));
+const Setting = lazy(() => import("./Admin/Pages/Settings/Setting"));
+const Reports = lazy(() => import("./Admin/Pages/Reports/Reports"));
+const Dashboard = lazy(() => import("./Admin/Pages/Dashboard/Dashboard"));
 
 
 function App(){
@@ -39,6 +40,7 @@ function App(){
 return(
 <>
 {!hideHeaderFooter && <Header />}
+<Suspense fallback={null}>
 <Routes>
 <Route path="/" element={<Home />}/>
 <Route path="/shop" element={<Shop />}/>
@@ -75,6 +77,7 @@ return(
 </Route>
 
 </Routes>
+</Suspense>
 {!hideHeaderFooter && <Footer />}
 </>
 )}

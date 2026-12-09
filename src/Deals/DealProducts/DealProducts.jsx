@@ -67,7 +67,7 @@ return(
   </button>
 <div className={`pb-1 pb-lg-2  ${Style.ProductBorder} ${Style.ProductImageBox}`}>
   <span className={Style.DiscountBadge}>-{discount}%</span>
-    <img src={product.image} className={Style.productImages} alt="" />
+    <img src={product.image} className={Style.productImages} alt="" loading="lazy" decoding="async" />
 </div>
 <div className={` ${Style.Caption} px-0`} >
 <h4 className={` ${Style.productName} mb-lg-0 my-1 mt-lg-1`}>{product.productName}</h4>

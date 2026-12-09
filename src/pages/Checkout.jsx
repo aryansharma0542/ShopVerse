@@ -298,7 +298,7 @@ return(
 {cart.map((item) => (
 <div key={item.id} className={`${Style.ProductContent} d-flex gap-lg-3 align-items-center position-relative`}>
 {/* <span className={Style.Count}>0</span>  */}
-<img src={item.image} alt={item.productName}/>
+<img src={item.image} alt={item.productName} loading="lazy" decoding="async" />
 <div className={Style.CartProductDetails}>
 <h4 className='mb-md-0'>{item.productName}</h4>
 <p className='mb-md-0'>₹{item.price.toLocaleString("en-IN")} each</p>

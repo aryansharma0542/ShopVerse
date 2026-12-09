@@ -1,4 +1,4 @@
-import { Children, createContext , useState } from "react";
+import { createContext , useMemo , useState } from "react";
 
 export const OrderContext = createContext();
 
@@ -13,9 +13,10 @@ export const OrderProvider = ({children}) => {
     return savedData ? JSON.parse(savedData) : null;
     })
 
+    const value = useMemo(() => ({orderDetails , setOrderDetails}), [orderDetails]);
 
     return(
-        <OrderContext.Provider value={{orderDetails , setOrderDetails}}>
+        <OrderContext.Provider value={value}>
             {children}
         </OrderContext.Provider>
     )

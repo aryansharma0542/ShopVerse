@@ -3,10 +3,10 @@ import Col from 'react-bootstrap/Col';
 import {AllProducts} from '../data';
 import { useParams } from 'react-router-dom';
 import Style from '../pages/ProductDetail.module.css'
-import ImageOne from '../assets/4232b002-c97a-4d20-976f-7585beb5e8f7.png'
-import ImageTwo from '../assets/7083328e-8d3a-4a32-b32a-ba266da8a230 (1).png'
-import ImageThree from '../assets/b08efb55-be80-4ab9-b9e8-bfc252d63943.png'
-import ImageFour from '../assets/2f98f726-31e9-4e03-a58e-ac293c53b5bd.png'
+import ImageOne from '../assets/4232b002-c97a-4d20-976f-7585beb5e8f7.webp'
+import ImageTwo from '../assets/7083328e-8d3a-4a32-b32a-ba266da8a230 (1).webp'
+import ImageThree from '../assets/b08efb55-be80-4ab9-b9e8-bfc252d63943.webp'
+import ImageFour from '../assets/2f98f726-31e9-4e03-a58e-ac293c53b5bd.webp'
 import { useState } from 'react';
 import ShippingWar from '../component/ShippingWarrenty/ShippingWar';
 import { useContext } from 'react';
@@ -90,16 +90,16 @@ Shop
 <Col lg={2} className='px-lg-2 d-flex justify-content-center align-items-center'>
 <div className={`d-flex align-items-center flex-column gap-lg-3 ${Style.ThumbNails}`}>
 <div className={Style.ThumNailBox}>
-<img src={ImageOne} className={Style.ThumNailImage} alt="" />
+<img src={ImageOne} className={Style.ThumNailImage} alt="" loading="lazy" decoding="async" />
 </div>
 <div className={Style.ThumNailBox}>
-<img src={ImageOne} className={Style.ThumNailImage} alt="" />
+<img src={ImageOne} className={Style.ThumNailImage} alt="" loading="lazy" decoding="async" />
 </div>
 <div className={Style.ThumNailBox}>
-<img src={ImageOne} className={Style.ThumNailImage} alt="" />
+<img src={ImageOne} className={Style.ThumNailImage} alt="" loading="lazy" decoding="async" />
 </div>
 <div className={Style.ThumNailBox}>
-<img src={ImageOne} className={Style.ThumNailImage} alt="" />
+<img src={ImageOne} className={Style.ThumNailImage} alt="" loading="lazy" decoding="async" />
 </div>
 </div>
 </Col>
@@ -115,7 +115,7 @@ Shop
 <i className="fa-regular fa-heart"></i>
 </button>
 
-<img src={findProduct.image} className={Style.MainImage} alt="" />
+<img src={findProduct.image} className={Style.MainImage} alt="" decoding="async" fetchPriority="high" />
 </div>
     </Col>
 </Row>

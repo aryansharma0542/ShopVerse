@@ -5,7 +5,7 @@ import Style from './ShopProducts.module.css'
 import { Link } from 'react-router-dom';
 import { useContext } from 'react';
 import { CartContext } from '../../Context/CartContext';
-import ImageOne from '../../assets/1624bd56-2b6c-4d27-8933-7f3491fc9d2c.png'
+import ImageOne from '../../assets/1624bd56-2b6c-4d27-8933-7f3491fc9d2c.webp'
 import { wishlistContext } from '../../Context/wishlistContext';
 
 
@@ -104,7 +104,7 @@ return(
   <small>
     Try adjusting your filters or clearing them to explore more products.
   </small>
-  <img src={ImageOne} className={Style.ImageOne} alt="" />
+  <img src={ImageOne} className={Style.ImageOne} alt="" loading="lazy" decoding="async" />
 </div>
 ) : (
   <>
@@ -121,7 +121,7 @@ return(
 <i className={`fa-heart ${wishlist.some((item) => item.id === product.id) ? `fa-solid ${Style.activeHeart}`: "fa-regular"}`}></i>
 </button>
 <div className={Style.ProductImageBox}>
-<img className={Style.ProductImage} src={product.image} alt="" />
+<img className={Style.ProductImage} src={product.image} alt="" loading="lazy" decoding="async" />
 </div>
 <div className={Style.ProductContent}>
 <h5 className={`mb-lg-1 ${Style.ProductName}`}>{product.productName}</h5>

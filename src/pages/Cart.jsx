@@ -55,6 +55,8 @@ function Cart() {
                                         <img
                                             src={item.image}
                                             alt={item.productName}
+                                            loading="lazy"
+                                            decoding="async"
                                         />
 
                                         <div className={Style.CartProductDetails}>

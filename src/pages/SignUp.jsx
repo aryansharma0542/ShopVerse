@@ -2,7 +2,7 @@ import Style from './SignUp.module.css';
 import Common from '../component/LeftPanel/LeftPanel.module.css'
 import Row from 'react-bootstrap/Row';
 import Col from 'react-bootstrap/Col';
-import ImageOne from '../assets/1624bd56-2b6c-4d27-8933-7f3491fc9d2c (1).png';
+import ImageOne from '../assets/1624bd56-2b6c-4d27-8933-7f3491fc9d2c (1).webp';
 import { Link } from 'react-router-dom';
 import LeftPanel from '../component/LeftPanel/LeftPanel'
 import { useState } from 'react';
@@ -81,7 +81,7 @@ description={<>join your community and get access to <br />exclusive offers, lat
 <div className={`${Style.Wrapper} p-lg-3`}>
 <div className={`${Style.Card} bg-light  p-lg-4`}>
     <div className={`${Style.logo} d-flex mb-lg-1 mb-lg-3 align-items-center justify-content-between`}>
-        <img src={ImageOne} className={`${Style.ImageOne}`}  alt="" />
+        <img src={ImageOne} className={`${Style.ImageOne}`} alt="" decoding="async" />
         <div className='d-flex align-items-center'>
 <Link to="/login" className={`mb-1 mb-lg-0 ${Style.AllreadyAccountOne}`}>Already have an account?<span className={`ms-lg-1 ${Style.LoginOne}`}>Login</span></Link>
         </div>

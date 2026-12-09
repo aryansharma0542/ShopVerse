@@ -1,4 +1,4 @@
-import { useReducer , useEffect , createContext } from "react";
+import { useReducer , useEffect , useMemo , createContext } from "react";
 
 export const CartContext = createContext();
 
@@ -30,7 +30,9 @@ export function CartProvider({children}){
         localStorage.setItem("cart", JSON.stringify(cart));
     }, [cart]);
 
+    const value = useMemo(() => ({cart , dispatch}), [cart]);
+
     return(
-        <CartContext.Provider value={{cart , dispatch}}>{children}</CartContext.Provider>
+        <CartContext.Provider value={value}>{children}</CartContext.Provider>
     )
 }

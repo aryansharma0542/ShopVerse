@@ -17,7 +17,7 @@ function AboutUsTrust(){
 <Col lg={3} sm={6} xs={6} className='px-2 d-flex'>
 <div className={` ${Style.QualityPurposesCard} d-flex  align-items-center`}>
 <div className={`${Style.QualityPurposesBox}`}>
-<img src={items.image} className={Style.QualityPurposesImage} alt="" />
+<img src={items.image} className={Style.QualityPurposesImage} alt="" loading="lazy" decoding="async" />
 </div>
 <div className={Style.QualityPurposesContent}>
 <h5 className={`${Style.heading} mb-lg-1 mb-md-1 mb-1`}>{items.heading}</h5>

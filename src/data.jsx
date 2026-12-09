@@ -1,47 +1,47 @@
 // Category Images : -> 
-import CategoryOneImage from './assets/c48088fb-2d88-4278-843e-cec81e0f97d6.png';
-import CategoryTwoImage from './assets/b695b887-e564-4d6d-9b14-531b30c1846c.png';   
-import CategoryThreeImage from './assets/b91c4b27-8420-4337-b655-fe6327743fde.png';
-import CategoryFourImage from './assets/37377305-efd7-4ca3-bfb3-bc2aad1e1f35.png';
-import CategoryFiveImage from './assets/26fc25b3-ab6e-48d4-bc60-71314b60ec43.png';
-import CategorySixImage from './assets/0b8f1ef1-dfe1-4528-8c0d-671bf413aab2.png';
-import CategorySevenImage from './assets/a373ba60-186f-48b1-b394-d1dd9f416524.png';
-import CategoryEightImage from './assets/86915fae-9f7e-4de4-a6fa-4b7b75068ed1.png';
+import CategoryOneImage from './assets/c48088fb-2d88-4278-843e-cec81e0f97d6.webp';
+import CategoryTwoImage from './assets/b695b887-e564-4d6d-9b14-531b30c1846c.webp';   
+import CategoryThreeImage from './assets/b91c4b27-8420-4337-b655-fe6327743fde.webp';
+import CategoryFourImage from './assets/37377305-efd7-4ca3-bfb3-bc2aad1e1f35.webp';
+import CategoryFiveImage from './assets/26fc25b3-ab6e-48d4-bc60-71314b60ec43.webp';
+import CategorySixImage from './assets/0b8f1ef1-dfe1-4528-8c0d-671bf413aab2.webp';
+import CategorySevenImage from './assets/a373ba60-186f-48b1-b394-d1dd9f416524.webp';
+import CategoryEightImage from './assets/86915fae-9f7e-4de4-a6fa-4b7b75068ed1.webp';
 
 // ShippingWarenty
-import ShippingWarrentyOne from './assets/ChatGPT Image Sep 4, 2026, 08_54_13 PM.png'
-import ShippingWarrentyTwo from './assets/85995f88-ef55-4e99-8059-88ff067f0e6d.png'
-import ShippingWarrentyThree from './assets/57a3867f-cbf2-431b-8e48-3464750b88ca.png'
-import ShippingWarrentyFour from './assets/d5dffa1d-196d-4c5b-afc4-01a07e880344.png'
+import ShippingWarrentyOne from './assets/ChatGPT Image Sep 4, 2026, 08_54_13 PM.webp'
+import ShippingWarrentyTwo from './assets/85995f88-ef55-4e99-8059-88ff067f0e6d.webp'
+import ShippingWarrentyThree from './assets/57a3867f-cbf2-431b-8e48-3464750b88ca.webp'
+import ShippingWarrentyFour from './assets/d5dffa1d-196d-4c5b-afc4-01a07e880344.webp'
 
 // BlogData
-import BlogDataOne from './assets/istockphoto-1495088043-612x612.jpg'
-import BlogDataTwo from './assets/images.jpg'
-import BlogDataThree from './assets/images (2).jpg'
-import BlogDataFour from './assets/images (1).jpg'
+import BlogDataOne from './assets/istockphoto-1495088043-612x612.webp'
+import BlogDataTwo from './assets/images.webp'
+import BlogDataThree from './assets/images (2).webp'
+import BlogDataFour from './assets/images (1).webp'
 
 // LatestBlogs 
-import LatestBlogOne from './assets/a4b6b7c4-e224-478c-91dc-d8f41eeff3dc.png';
-import LatestBlogTwo from './assets/ba6d85e3-31d0-436c-8264-3f4ce68b1e36.png';
-import LatestBlogThree from './assets/bc5c1c0a-93fd-4861-bb30-d4d287c347cf.png';
+import LatestBlogOne from './assets/a4b6b7c4-e224-478c-91dc-d8f41eeff3dc.webp';
+import LatestBlogTwo from './assets/ba6d85e3-31d0-436c-8264-3f4ce68b1e36.webp';
+import LatestBlogThree from './assets/bc5c1c0a-93fd-4861-bb30-d4d287c347cf.webp';
 
 // ContactUsCard
-import ContactUsCardOne from './assets/90b72c6f-6636-46d6-85f7-2840dfa1ad3b.png';
-import ContactUsCardTwo from './assets/e6aebe56-bbe8-4368-a815-63c63a0bf623.png';
-import ContactUsCardThree from './assets/48f5a29e-87f6-4364-b9dc-c5a344d8ba7b.png';
-import ContactUsCardFour from './assets/1479b9bb-8523-48fb-97c5-c990cc13e864.png';
+import ContactUsCardOne from './assets/90b72c6f-6636-46d6-85f7-2840dfa1ad3b.webp';
+import ContactUsCardTwo from './assets/e6aebe56-bbe8-4368-a815-63c63a0bf623.webp';
+import ContactUsCardThree from './assets/48f5a29e-87f6-4364-b9dc-c5a344d8ba7b.webp';
+import ContactUsCardFour from './assets/1479b9bb-8523-48fb-97c5-c990cc13e864.webp';
 
 // 
-import HappYcustOne from './assets/2de4eb3e-8e2f-4972-b5fc-cd9e1c9b8e64.png'
-import HappYcustTwo from './assets/138d3e58-0c82-4713-a037-bb4d2a86b8e3.png'
-import HappYcustThree from './assets/5d359417-c119-4fdf-bee1-d0269718b78e.png'
-import HappYcustFour from './assets/33867851-68b6-4d2b-9533-3a28639fd3fc.png'
+import HappYcustOne from './assets/2de4eb3e-8e2f-4972-b5fc-cd9e1c9b8e64.webp'
+import HappYcustTwo from './assets/138d3e58-0c82-4713-a037-bb4d2a86b8e3.webp'
+import HappYcustThree from './assets/5d359417-c119-4fdf-bee1-d0269718b78e.webp'
+import HappYcustFour from './assets/33867851-68b6-4d2b-9533-3a28639fd3fc.webp'
 
 // QualityPurposes
-import QualityPurposesOne from './assets/54123269-57ef-4539-acf3-c754b2dbda0b.png';
-import QualityPurposesTwo from './assets/7737120f-eb2e-4479-94b6-828e5670cbf7 (1).png';
-import QualityPurposesThree from './assets/ffeccddd-9fee-43d5-ac9b-1491caabe7d4.png';
-import QualityPurposesFour from './assets/7984920b-f985-4ced-a56f-db3c5278e7d7.png';
+import QualityPurposesOne from './assets/54123269-57ef-4539-acf3-c754b2dbda0b.webp';
+import QualityPurposesTwo from './assets/7737120f-eb2e-4479-94b6-828e5670cbf7 (1).webp';
+import QualityPurposesThree from './assets/ffeccddd-9fee-43d5-ac9b-1491caabe7d4.webp';
+import QualityPurposesFour from './assets/7984920b-f985-4ced-a56f-db3c5278e7d7.webp';
 
 
 // Products
@@ -154,7 +154,7 @@ export let AllProducts = [
   // ================= MEN =================
   {
     id: 1,
-    image: "/product_01.png",
+    image: "/product_01.webp",
     productName: "Classic Cotton T-Shirt",
     category: "T-Shirt",
     mainCategory: "Men",
@@ -174,7 +174,7 @@ export let AllProducts = [
   },
   {
     id: 2,
-      image: "/product_02.png",
+      image: "/product_02.webp",
     productName: "Slim Fit Denim Jeans",
     category: "Jeans",
     mainCategory: "Men",
@@ -193,7 +193,7 @@ export let AllProducts = [
   },
   {
     id: 3,
-      image: "/product_03.png",
+      image: "/product_03.webp",
     productName: "Regular Fit Casual Shirt",
     category: "Shirt",
     mainCategory: "Men",
@@ -210,7 +210,7 @@ export let AllProducts = [
   },
   {
     id: 4,
-       image: "/product_04.png",
+       image: "/product_04.webp",
     productName: "Men's Hooded Sweatshirt",
     category: "Hoodie",
     mainCategory: "Men",
@@ -228,7 +228,7 @@ export let AllProducts = [
   },
   {
     id: 5,
-       image: "/product_05.png",
+       image: "/product_05.webp",
     productName: "Lightweight Bomber Jacket",
     category: "Jacket",
     mainCategory: "Men",
@@ -247,7 +247,7 @@ export let AllProducts = [
   },
   {
     id: 6,
-     image: "/product_06.png",
+     image: "/product_06.webp",
     productName: "Men's Formal Trousers",
     category: "Trousers",
     mainCategory: "Men",
@@ -264,7 +264,7 @@ export let AllProducts = [
   },
   {
     id: 7,
-      image: "/product_07.png",
+      image: "/product_07.webp",
     productName: "Premium Polo T-Shirt",
     category: "Polo T-Shirt",
     mainCategory: "Men",
@@ -281,7 +281,7 @@ export let AllProducts = [
   },
   {
     id: 8,
-    image: "/product_08.png",
+    image: "/product_08.webp",
     productName: "Men's Checked Casual Shirt",
     category: "Shirt",
     mainCategory: "Men",
@@ -298,7 +298,7 @@ export let AllProducts = [
   },
   {
     id: 9,
-      image: "/product_09.png",
+      image: "/product_09.webp",
     productName: "Cotton Cargo Pants",
     category: "Cargo Pants",
     mainCategory: "Men",
@@ -311,7 +311,7 @@ export let AllProducts = [
   },
   {
     id: 10,
-      image: "/product_10.png",
+      image: "/product_10.webp",
     productName: "Men's Sports Track Pants",
     category: "Track Pants",
     mainCategory: "Men",
@@ -324,7 +324,7 @@ export let AllProducts = [
   },
   {
     id: 11,
-    image: "/product_11.png",
+    image: "/product_11.webp",
     productName: "Leather Finish Wallet",
     category: "Wallet",
     mainCategory: "Men",
@@ -336,7 +336,7 @@ export let AllProducts = [
   },
   {
     id: 12,
-       image: "/product_12.png",
+       image: "/product_12.webp",
     productName: "Men's Casual Blazer",
     category: "Blazer",
     mainCategory: "Men",
@@ -354,7 +354,7 @@ export let AllProducts = [
   },
   {
     id: 13,
-        image: "/product_13.png",
+        image: "/product_13.webp",
     productName: "Classic Denim Jacket",
     category: "Jacket",
     mainCategory: "Men",
@@ -372,7 +372,7 @@ export let AllProducts = [
   },
   {
     id: 14,
-       image: "/product_14.png",
+       image: "/product_14.webp",
     productName: "Men's Linen Summer Shirt",
     category: "Shirt",
     mainCategory: "Men",
@@ -391,7 +391,7 @@ export let AllProducts = [
   },
   {
     id: 15,
-       image: "/product_15.png",
+       image: "/product_15.webp",
     productName: "Comfort Fit Joggers",
     category: "Joggers",
     mainCategory: "Men",
@@ -408,7 +408,7 @@ export let AllProducts = [
   },
  {
   id: 16,
-  image: "/product_16.png",
+  image: "/product_16.webp",
   productName: "Men's Printed Casual Shirt",
   category: "Shirt",
   mainCategory: "Men",
@@ -427,7 +427,7 @@ export let AllProducts = [
 
 {
   id: 17,
-  image: "/product_17.png",
+  image: "/product_17.webp",
   productName: "Men's Black Sweater",
   category: "Sweater",
   mainCategory: "Men",
@@ -445,7 +445,7 @@ export let AllProducts = [
 
 {
   id: 18,
-  image: "/product_18.png",
+  image: "/product_18.webp",
   productName: "Men's Cotton Shorts",
   category: "Shorts",
   mainCategory: "Men",
@@ -464,7 +464,7 @@ export let AllProducts = [
 
 {
   id: 19,
-  image: "/product_19.png",
+  image: "/product_19.webp",
   productName: "Men's Black Tank Top",
   category: "Tank Top",
   mainCategory: "Men",
@@ -483,7 +483,7 @@ export let AllProducts = [
 
 {
   id: 20,
-  image: "/product_20.png",
+  image: "/product_20.webp",
   productName: "Men's White Boxer Briefs",
   category: "Innerwear",
   mainCategory: "Men",
@@ -502,7 +502,7 @@ export let AllProducts = [
 //   // ================= WOMEN =================
 {
   id: 21,
-  image: "/product_21.png",
+  image: "/product_21.webp",
   productName: "Women's Basic T-Shirt",
   category: "T-Shirt",
   mainCategory: "Women",
@@ -520,7 +520,7 @@ export let AllProducts = [
 },
 {
   id: 22,
-  image: "/product_22.png",
+  image: "/product_22.webp",
   productName: "Women's Straight Jeans",
   category: "Jeans",
   mainCategory: "Women",
@@ -536,7 +536,7 @@ export let AllProducts = [
 },
 {
   id: 23,
-  image: "/product_23.png",
+  image: "/product_23.webp",
   productName: "Floral Casual Top",
   category: "Top",
   mainCategory: "Women",
@@ -554,7 +554,7 @@ export let AllProducts = [
 },
 {
   id: 24,
-  image: "/product_24.png",
+  image: "/product_24.webp",
   productName: "Women's Hoodie",
   category: "Hoodie",
   mainCategory: "Women",
@@ -571,7 +571,7 @@ export let AllProducts = [
 },
 {
   id: 25,
-  image: "/product_25.png",
+  image: "/product_25.webp",
   productName: "Women's Trench Coat",
   category: "Coat",
   mainCategory: "Women",
@@ -588,7 +588,7 @@ export let AllProducts = [
 },
 {
   id: 26,
-  image: "/product_26.png",
+  image: "/product_26.webp",
   productName: "Floral Summer Dress",
   category: "Dress",
   mainCategory: "Women",
@@ -606,7 +606,7 @@ export let AllProducts = [
 },
 {
   id: 27,
-  image: "/product_27.png",
+  image: "/product_27.webp",
   productName: "Women's Wide-Leg Pants",
   category: "Pants",
   mainCategory: "Women",
@@ -622,7 +622,7 @@ export let AllProducts = [
 },
 {
   id: 28,
-  image: "/product_28.png",
+  image: "/product_28.webp",
   productName: "Women's Black Leggings",
   category: "Leggings",
   mainCategory: "Women",
@@ -639,7 +639,7 @@ export let AllProducts = [
 },
 {
   id: 29,
-  image: "/product_29.png",
+  image: "/product_29.webp",
   productName: "Women's Cardigan",
   category: "Cardigan",
   mainCategory: "Women",
@@ -656,7 +656,7 @@ export let AllProducts = [
 },
 {
   id: 30,
-  image: "/product_30.png",
+  image: "/product_30.webp",
   productName: "Women's Denim Jacket",
   category: "Jacket",
   mainCategory: "Women",
@@ -672,7 +672,7 @@ export let AllProducts = [
 },
 {
   id: 31,
-  image: "/product_31.png",
+  image: "/product_31.webp",
   productName: "Women's Tank Top",
   category: "Top",
   mainCategory: "Women",
@@ -688,7 +688,7 @@ export let AllProducts = [
 },
 {
   id: 32,
-  image: "/product_32.png",
+  image: "/product_32.webp",
   productName: "Women's Bralette Pack",
   category: "Innerwear",
   mainCategory: "Women",
@@ -705,7 +705,7 @@ export let AllProducts = [
 },
 {
   id: 33,
-  image: "/product_33.png",
+  image: "/product_33.webp",
   productName: "Women's Co-ord Set",
   category: "Co-ord Set",
   mainCategory: "Women",
@@ -723,7 +723,7 @@ export let AllProducts = [
 },
 {
   id: 34,
-  image: "/product_34.png",
+  image: "/product_34.webp",
   productName: "Women's Pleated Skirt",
   category: "Skirt",
   mainCategory: "Women",
@@ -740,7 +740,7 @@ export let AllProducts = [
 },
 {
   id: 35,
-  image: "/product_35.png",
+  image: "/product_35.webp",
   productName: "Women's Casual Dress",
   category: "Dress",
   mainCategory: "Women",
@@ -756,7 +756,7 @@ export let AllProducts = [
 },
 {
   id: 36,
-  image: "/product_36.png",
+  image: "/product_36.webp",
   productName: "Women's White Sneakers",
   category: "Sneakers",
   mainCategory: "Women",
@@ -772,7 +772,7 @@ export let AllProducts = [
 },
 {
   id: 37,
-  image: "/product_37.png",
+  image: "/product_37.webp",
   productName: "Women's Beige Heels",
   category: "Heels",
   mainCategory: "Women",
@@ -789,7 +789,7 @@ export let AllProducts = [
 },
 {
   id: 38,
-  image: "/product_38.png",
+  image: "/product_38.webp",
   productName: "Women's Black Pumps",
   category: "Heels",
   mainCategory: "Women",
@@ -806,7 +806,7 @@ export let AllProducts = [
 },
 {
   id: 39,
-  image: "/product_39.png",
+  image: "/product_39.webp",
   productName: "Women's Bow Sandals",
   category: "Sandals",
   mainCategory: "Women",
@@ -822,7 +822,7 @@ export let AllProducts = [
 },
 {
   id: 40,
-  image: "/product_40.png",
+  image: "/product_40.webp",
   productName: "Women's Round Sunglasses",
   category: "Sunglasses",
   mainCategory: "Women",
@@ -837,7 +837,7 @@ export let AllProducts = [
 //   // ================= ELECTRONICS =================
   {
     id: 41,
-   image: "/product_41.png",
+   image: "/product_41.webp",
     productName: "Samsung Galaxy A15",
            deal : true,
     category: "Smartphone",
@@ -854,7 +854,7 @@ export let AllProducts = [
   },
   {
     id: 42,
-  image: "/product_42.png",
+  image: "/product_42.webp",
     productName: "Redmi Note 13",
     category: "Smartphone",
     mainCategory: "Electronics",
@@ -871,7 +871,7 @@ export let AllProducts = [
   },
   {
     id: 43,
-   image: "/product_43.png",
+   image: "/product_43.webp",
     productName: "HP Core i5 Laptop",
     category: "Laptop",
      tag : "NewArrivals",
@@ -888,7 +888,7 @@ export let AllProducts = [
   },
   {
     id: 44,
- image: "/product_44.png",
+ image: "/product_44.webp",
     productName: "Wireless Bluetooth Earbuds",
     category: "Earbuds",
     mainCategory: "Electronics",
@@ -903,7 +903,7 @@ export let AllProducts = [
   },
   {
     id: 45,
-    image: "/product_45.png",
+    image: "/product_45.webp",
     productName: "Portable Bluetooth Speaker",
     category: "Speaker",
     mainCategory: "Electronics",
@@ -919,7 +919,7 @@ export let AllProducts = [
   },
   {
     id: 46,
-    image: "/product_46.png",
+    image: "/product_46.webp",
     productName: "Fast Charging Power Bank",
     category: "Power Bank",
     mainCategory: "Electronics",
@@ -935,7 +935,7 @@ export let AllProducts = [
   },
   {
     id: 47,
-    image: "/product_47.png",
+    image: "/product_47.webp",
     productName: "Smart LED Television",
     category: "Television",
     mainCategory: "Electronics",
@@ -950,7 +950,7 @@ export let AllProducts = [
   },
   {
     id: 48,
-    image: "/product_48.png",
+    image: "/product_48.webp",
     productName: "Mechanical Gaming Keyboard",
     category: "Keyboard",
     mainCategory: "Electronics",
@@ -965,7 +965,7 @@ export let AllProducts = [
   },
   {
     id: 49,
-   image: "/product_49.png",
+   image: "/product_49.webp",
     productName: "Wireless Optical Mouse",
     category: "Mouse",
     mainCategory: "Electronics",
@@ -982,7 +982,7 @@ export let AllProducts = [
   },
   {
     id: 50,
-   image: "/product_50.png",
+   image: "/product_50.webp",
     productName: "USB Type C Fast Charger",
     category: "Charger",
     mainCategory: "Electronics",
@@ -998,7 +998,7 @@ export let AllProducts = [
   },
   {
     id: 51,
-    image: "/product_51.png",
+    image: "/product_51.webp",
     productName: "Noise Cancelling Headphones",
     category: "Headphones",
     mainCategory: "Electronics",
@@ -1014,7 +1014,7 @@ export let AllProducts = [
   },
   {
     id: 52,
-   image: "/product_52.png",
+   image: "/product_52.webp",
     productName: "Fitness Smart Band",
     category: "Smart Band",
     mainCategory: "Electronics",
@@ -1029,7 +1029,7 @@ export let AllProducts = [
   },
   {
     id: 53,
-    image: "/product_53.png",
+    image: "/product_53.webp",
     productName: "HD Webcam for Laptop",
     category: "Webcam",
     mainCategory: "Electronics",
@@ -1043,7 +1043,7 @@ export let AllProducts = [
   },
   {
     id: 54,
-    image: "/product_54.png",
+    image: "/product_54.webp",
     productName: "WiFi Smart Router",
     category: "Router",
     mainCategory: "Electronics",
@@ -1059,7 +1059,7 @@ export let AllProducts = [
   },
   {
     id: 55,
-   image: "/product_55.png",
+   image: "/product_55.webp",
     productName: "Electric Room Heater",
     category: "Room Heater",
     mainCategory: "Electronics",
@@ -1076,7 +1076,7 @@ export let AllProducts = [
   },
   {
     id: 56,
-    image: "/product_56.png",
+    image: "/product_56.webp",
     productName: "Digital Kitchen Weighing Scale",
     category: "Digital Scale",
     mainCategory: "Electronics",
@@ -1092,7 +1092,7 @@ export let AllProducts = [
   },
   {
     id: 57,
-    image: "/product_57.png",
+    image: "/product_57.webp",
     productName: "Mini USB Desk Fan",
     category: "Desk Fan",
     mainCategory: "Electronics",
@@ -1107,7 +1107,7 @@ export let AllProducts = [
   },
   {
     id: 58,
-  image: "/product_58.png",
+  image: "/product_58.webp",
     productName: "Rechargeable Emergency Light",
     category: "Emergency Light",
     mainCategory: "Electronics",
@@ -1123,7 +1123,7 @@ export let AllProducts = [
   },
   {
     id: 59,
-   image: "/product_59.png",
+   image: "/product_59.webp",
     productName: "Smart Home Security Camera",
     category: "Security Camera",
     mainCategory: "Electronics",
@@ -1139,7 +1139,7 @@ export let AllProducts = [
   },
   {
     id: 60,
-image: "/product_60.png",
+image: "/product_60.webp",
     productName: "Digital Alarm Clock",
     category: "Alarm Clock",
     mainCategory: "Electronics",
@@ -1157,7 +1157,7 @@ image: "/product_60.png",
 //   // ================= HOME & LIVING =================
 {
   id: 61,
-  image: "/product_61.png",
+  image: "/product_61.webp",
   productName: "Luxury King Size Bed",
   category: "Bed",
   mainCategory: "Home & Living",
@@ -1173,7 +1173,7 @@ image: "/product_60.png",
 
 {
   id: 62,
-  image: "/product_62.png",
+  image: "/product_62.webp",
   productName: "Premium Soft Blanket",
   category: "Blanket",
    tag : "NewArrivals",
@@ -1190,7 +1190,7 @@ image: "/product_60.png",
 
 {
   id: 63,
-  image: "/product_63.png",
+  image: "/product_63.webp",
   productName: "Comforter Bedding Set",
   category: "Comforter",
   mainCategory: "Home & Living",
@@ -1206,7 +1206,7 @@ image: "/product_60.png",
 
 {
   id: 64,
-  image: "/product_64.png",
+  image: "/product_64.webp",
   productName: "Decorative Printed Cushion",
   category: "Cushion",
   mainCategory: "Home & Living",
@@ -1222,7 +1222,7 @@ image: "/product_60.png",
 
 {
   id: 65,
-  image: "/product_65.png",
+  image: "/product_65.webp",
   productName: "Blackout Window Curtains",
   category: "Curtains",
   mainCategory: "Home & Living",
@@ -1239,7 +1239,7 @@ image: "/product_60.png",
 
 {
   id: 66,
-  image: "/product_66.png",
+  image: "/product_66.webp",
   productName: "Modern Dining Table Set",
   category: "Dining Table",
   mainCategory: "Home & Living",
@@ -1253,7 +1253,7 @@ image: "/product_60.png",
 
 {
   id: 67,
-  image: "/product_67.png",
+  image: "/product_67.webp",
   productName: "Comfortable Sofa",
   category: "Sofa",
   mainCategory: "Home & Living",
@@ -1266,7 +1266,7 @@ image: "/product_60.png",
 
 {
   id: 68,
-  image: "/product_68.png",
+  image: "/product_68.webp",
   productName: "Round Wooden Coffee Table",
   category: "Coffee Table",
   mainCategory: "Home & Living",
@@ -1280,7 +1280,7 @@ image: "/product_60.png",
 
 {
   id: 69,
-  image: "/product_69.png",
+  image: "/product_69.webp",
   productName: "Modern Floor Lamp",
   category: "Floor Lamp",
   mainCategory: "Home & Living",
@@ -1295,7 +1295,7 @@ image: "/product_60.png",
 
 {
   id: 70,
-  image: "/product_70.png",
+  image: "/product_70.webp",
   productName: "Decorative Ceiling Fan",
   category: "Ceiling Fan",
   mainCategory: "Home & Living",
@@ -1310,7 +1310,7 @@ image: "/product_60.png",
 
 {
   id: 71,
-  image: "/product_71.png",
+  image: "/product_71.webp",
   productName: "Premium Floor Carpet",
   category: "Carpet",
   mainCategory: "Home & Living",
@@ -1325,7 +1325,7 @@ image: "/product_60.png",
 
 {
   id: 72,
-  image: "/product_72.png",
+  image: "/product_72.webp",
   productName: "Soft Bath Towel Set",
   category: "Towel",
   mainCategory: "Home & Living",
@@ -1339,7 +1339,7 @@ image: "/product_60.png",
 
 {
   id: 73,
-  image: "/product_73.png",
+  image: "/product_73.webp",
   productName: "Foldable Laundry Basket",
   category: "Laundry Basket",
   mainCategory: "Home & Living",
@@ -1353,7 +1353,7 @@ image: "/product_60.png",
 
 {
   id: 74,
-  image: "/product_74.png",
+  image: "/product_74.webp",
   productName: "Kitchen Storage Containers",
   category: "Storage Containers",
   mainCategory: "Home & Living",
@@ -1367,7 +1367,7 @@ image: "/product_60.png",
 
 {
   id: 75,
-  image: "/product_75.png",
+  image: "/product_75.webp",
   productName: "Non Stick Cookware Set",
   category: "Cookware",
      deal : true,
@@ -1381,7 +1381,7 @@ image: "/product_60.png",
 
 {
   id: 76,
-  image: "/product_76.png",
+  image: "/product_76.webp",
   productName: "Digital Air Fryer",
   category: "Air Fryer",
   mainCategory: "Home & Living",
@@ -1394,7 +1394,7 @@ image: "/product_60.png",
 
 {
   id: 77,
-  image: "/product_77.png",
+  image: "/product_77.webp",
   productName: "Luxury Scented Candle",
   category: "Scented Candle",
      deal : true,
@@ -1408,7 +1408,7 @@ image: "/product_60.png",
 
 {
   id: 78,
-  image: "/product_78.png",
+  image: "/product_78.webp",
   productName: "Artificial Green Plants",
   category: "Artificial Plant",
      tag : "bestSelling",
@@ -1423,7 +1423,7 @@ image: "/product_60.png",
 
 {
   id: 79,
-  image: "/product_79.png",
+  image: "/product_79.webp",
   productName: "Decorative Wall Photo Frames",
   category: "Photo Frame",
   mainCategory: "Home & Living",
@@ -1440,7 +1440,7 @@ image: "/product_60.png",
 
 {
   id: 80,
-  image: "/product_80.png",
+  image: "/product_80.webp",
   productName: "Welcome Door Mat",
   category: "Door Mat",
    tag : "NewArrivals",
@@ -1458,7 +1458,7 @@ image: "/product_60.png",
 //   // ================= FOOTWEAR =================
 {
   id: 81,
-  image: "/product_81.png",
+  image: "/product_81.webp",
   productName: "Urban Running Sneakers",
    tag : "NewArrivals",
   category: "Sneakers",
@@ -1475,7 +1475,7 @@ image: "/product_60.png",
 
 {
   id: 82,
-  image: "/product_82.png",
+  image: "/product_82.webp",
   productName: "Classic Leather Formal Shoes",
   category: "Formal Shoes",
   mainCategory: "Footwear",
@@ -1491,7 +1491,7 @@ image: "/product_60.png",
 
 {
   id: 83,
-  image: "/product_83.png",
+  image: "/product_83.webp",
   productName: "Comfort Daily Wear Sandals",
   category: "Sandals",
   mainCategory: "Footwear",
@@ -1508,7 +1508,7 @@ image: "/product_60.png",
 
 {
   id: 84,
-  image: "/product_84.png",
+  image: "/product_84.webp",
   productName: "Women's Block Heels",
   category: "Heels",
   mainCategory: "Footwear",
@@ -1525,7 +1525,7 @@ image: "/product_60.png",
 
 {
   id: 85,
-  image: "/product_85.png",
+  image: "/product_85.webp",
   productName: "Lightweight Walking Shoes",
   category: "Walking Shoes",
   mainCategory: "Footwear",
@@ -1541,7 +1541,7 @@ image: "/product_60.png",
 
 {
   id: 86,
-  image: "/product_86.png",
+  image: "/product_86.webp",
   productName: "High Ankle Casual Boots",
   category: "Boots",
   mainCategory: "Footwear",
@@ -1557,7 +1557,7 @@ image: "/product_60.png",
 
 {
   id: 87,
-  image: "/product_87.png",
+  image: "/product_87.webp",
   productName: "Everyday Flip Flops",
   category: "Flip Flops",
      deal : true,
@@ -1575,7 +1575,7 @@ image: "/product_60.png",
 
 {
   id: 88,
-  image: "/product_88.png",
+  image: "/product_88.webp",
   productName: "Sports Training Shoes",
   category: "Sports Shoes",
   mainCategory: "Footwear",
@@ -1591,7 +1591,7 @@ image: "/product_60.png",
 
 {
   id: 89,
-  image: "/product_89.png",
+  image: "/product_89.webp",
   productName: "Women's Ballet Flats",
   category: "Flats",
   mainCategory: "Footwear",
@@ -1607,7 +1607,7 @@ image: "/product_60.png",
 
 {
   id: 90,
-  image: "/product_90.png",
+  image: "/product_90.webp",
   productName: "Men's Casual Loafers",
   category: "Loafers",
   mainCategory: "Footwear",
@@ -1623,7 +1623,7 @@ image: "/product_60.png",
 
 {
   id: 91,
-  image: "/product_91.png",
+  image: "/product_91.webp",
   productName: "Comfort Foam Slippers",
   category: "Slippers",
   mainCategory: "Footwear",
@@ -1640,7 +1640,7 @@ image: "/product_60.png",
 
 {
   id: 92,
-  image: "/product_92.png",
+  image: "/product_92.webp",
   productName: "Canvas Lace Up Shoes",
   category: "Canvas Shoes",
   mainCategory: "Footwear",
@@ -1656,7 +1656,7 @@ image: "/product_60.png",
 
 {
   id: 93,
-  image: "/product_93.png",
+  image: "/product_93.webp",
   productName: "Kids Velcro Sneakers",
   category: "Kids Shoes",
   mainCategory: "Footwear",
@@ -1673,7 +1673,7 @@ image: "/product_60.png",
 
 {
   id: 94,
-  image: "/product_94.png",
+  image: "/product_94.webp",
   productName: "Women's Wedge Sandals",
   category: "Wedge Sandals",
   mainCategory: "Footwear",
@@ -1689,7 +1689,7 @@ image: "/product_60.png",
 
 {
   id: 95,
-  image: "/product_95.png",
+  image: "/product_95.webp",
   productName: "Waterproof Trekking Shoes",
   category: "Trekking Shoes",
   mainCategory: "Footwear",
@@ -1706,7 +1706,7 @@ image: "/product_60.png",
 
 {
   id: 96,
-  image: "/product_96.png",
+  image: "/product_96.webp",
   productName: "Minimal White Sneakers",
   category: "Sneakers",
   mainCategory: "Footwear",
@@ -1722,7 +1722,7 @@ image: "/product_60.png",
 
 {
   id: 97,
-  image: "/product_97.png",
+  image: "/product_97.webp",
   productName: "Traditional Jutti",
   category: "Jutti",
   mainCategory: "Footwear",
@@ -1738,7 +1738,7 @@ image: "/product_60.png",
 
 {
   id: 98,
-  image: "/product_98.png",
+  image: "/product_98.webp",
   productName: "Men's Driving Moccasins",
   category: "Moccasins",
      deal : true,
@@ -1755,7 +1755,7 @@ image: "/product_60.png",
 
 {
   id: 99,
-  image: "/product_99.png",
+  image: "/product_99.webp",
   productName: "Beach Wear Slides",
   category: "Slides",
   mainCategory: "Footwear",
@@ -1772,7 +1772,7 @@ image: "/product_60.png",
 
 {
   id: 100,
-  image: "/product_100.png",
+  image: "/product_100.webp",
   productName: "Premium Chelsea Boots",
   category: "Chelsea Boots",
   mainCategory: "Footwear",
@@ -1790,7 +1790,7 @@ image: "/product_60.png",
 {
 
   id: 101,
-  image: "/product_101.png",
+  image: "/product_101.webp",
   productName: "Hydrating Face Wash",
   category: "Face Wash",
   mainCategory: "Beauty",
@@ -1806,7 +1806,7 @@ image: "/product_60.png",
 },
 {
   id: 102,
-  image: "/product_102.png",
+  image: "/product_102.webp",
   productName: "Vitamin C Face Serum",
   category: "Face Serum",
   mainCategory: "Beauty",
@@ -1822,7 +1822,7 @@ image: "/product_60.png",
 },
 {
   id: 103,
-  image: "/product_103.png",
+  image: "/product_103.webp",
   productName: "Matte Finish Lipstick",
   category: "Lipstick",
   mainCategory: "Beauty",
@@ -1837,7 +1837,7 @@ options: {
 },
 {
   id: 104,
-  image: "/product_104.png",
+  image: "/product_104.webp",
   productName: "Long Lasting Perfume",
   category: "Perfume",
   mainCategory: "Beauty",
@@ -1853,7 +1853,7 @@ options: {
 },
 {
   id: 105,
-  image: "/product_105.png",
+  image: "/product_105.webp",
   productName: "Daily Moisturizing Cream",
   category: "Moisturizer",
      deal : true,
@@ -1869,7 +1869,7 @@ options: {
 },
 {
   id: 106,
-  image: "/product_106.png",
+  image: "/product_106.webp",
   productName: "SPF 50 Sunscreen Lotion",
   category: "Sunscreen",
   mainCategory: "Beauty",
@@ -1884,7 +1884,7 @@ options: {
 },
 {
   id: 107,
-  image: "/product_107.png",
+  image: "/product_107.webp",
   productName: "Nourishing Hair Oil",
   category: "Hair Oil",
   mainCategory: "Beauty",
@@ -1899,7 +1899,7 @@ options: {
 },
 {
   id: 108,
-  image: "/product_108.png",
+  image: "/product_108.webp",
   productName: "Anti Dandruff Shampoo",
   category: "Shampoo",
   mainCategory: "Beauty",
@@ -1915,7 +1915,7 @@ options: {
 },
 {
   id: 109,
-  image: "/product_109.png",
+  image: "/product_109.webp",
   productName: "Hydrating Hair Conditioner",
   category: "Conditioner",
   mainCategory: "Beauty",
@@ -1932,7 +1932,7 @@ options: {
 },
 {
   id: 110,
-  image: "/product_110.png",
+  image: "/product_110.webp",
   productName: "Waterproof Kajal",
   category: "Kajal",
   mainCategory: "Beauty",
@@ -1947,7 +1947,7 @@ options: {
 },
 {
   id: 111,
-  image: "/product_111.png",
+  image: "/product_111.webp",
   productName: "Liquid Eyeliner",
   category: "Eyeliner",
   mainCategory: "Beauty",
@@ -1963,7 +1963,7 @@ options: {
 },
 {
   id: 112,
-  image: "/product_112.png",
+  image: "/product_112.webp",
   productName: "Volumizing Mascara",
   category: "Mascara",
   mainCategory: "Beauty",
@@ -1979,7 +1979,7 @@ options: {
 },
 {
   id: 113,
-  image: "/product_113.png",
+  image: "/product_113.webp",
   productName: "Soft Blush Powder",
   category: "Blush",
   mainCategory: "Beauty",
@@ -1994,7 +1994,7 @@ options: {
 },
 {
   id: 114,
-  image: "/product_114.png",
+  image: "/product_114.webp",
   productName: "Compact Face Powder",
   category: "Compact Powder",
   mainCategory: "Beauty",
@@ -2009,7 +2009,7 @@ options: {
 },
 {
   id: 115,
-  image: "/product_115.png",
+  image: "/product_115.webp",
   productName: "Makeup Brush Set",
   category: "Makeup Brushes",
   mainCategory: "Beauty",
@@ -2022,7 +2022,7 @@ options: {
 },
 {
   id: 116,
-  image: "/product_116.png",
+  image: "/product_116.webp",
   productName: "Aloe Vera Face Gel",
   category: "Face Gel",
   mainCategory: "Beauty",
@@ -2039,7 +2039,7 @@ options: {
 
 {
   id: 117,
-  image: "/product_117.png",
+  image: "/product_117.webp",
   productName: "Rose Water Toner",
   category: "Toner",
   mainCategory: "Beauty",
@@ -2055,7 +2055,7 @@ options: {
 },
 {
   id: 118,
-  image: "/product_118.png",
+  image: "/product_118.webp",
   productName: "Gentle Body Lotion",
   category: "Body Lotion",
   mainCategory: "Beauty",
@@ -2070,7 +2070,7 @@ options: {
 },
 {
   id: 119,
-  image: "/product_119.png",
+  image: "/product_119.webp",
   productName: "Refreshing Body Mist",
   category: "Body Mist",
   mainCategory: "Beauty",
@@ -2086,7 +2086,7 @@ options: {
 },
 {
   id: 120,
-  image: "/product_120.png",
+  image: "/product_120.webp",
   productName: "Herbal Face Scrub",
   category: "Face Scrub",
   mainCategory: "Beauty",
@@ -2102,7 +2102,7 @@ options: {
 //   // ================= SPORTS =================
 {
   id: 121,
-  image: "/product_121.png",
+  image: "/product_121.webp",
   productName: "Professional Cricket Bat",
   category: "Cricket Bat",
   mainCategory: "Sports",
@@ -2116,7 +2116,7 @@ options: {
 },
 {
   id: 122,
-  image: "/product_122.png",
+  image: "/product_122.webp",
   productName: "Training Football",
   category: "Football",
   mainCategory: "Sports",
@@ -2128,7 +2128,7 @@ options: {
 },
 {
   id: 123,
-  image: "/product_123.png",
+  image: "/product_123.webp",
   productName: "Adjustable Dumbbell Set",
   category: "Dumbbells",
   mainCategory: "Sports",
@@ -2142,7 +2142,7 @@ options: {
 },
 {
   id: 124,
-  image: "/product_124.png",
+  image: "/product_124.webp",
   productName: "Non Slip Yoga Mat",
   category: "Yoga Mat",
   mainCategory: "Sports",
@@ -2154,7 +2154,7 @@ options: {
 },
 {
   id: 125,
-  image: "/product_125.png",
+  image: "/product_125.webp",
   productName: "Skipping Rope with Counter",
   category: "Skipping Rope",
   mainCategory: "Sports",
@@ -2167,7 +2167,7 @@ options: {
 },
 {
   id: 126,
-  image: "/product_126.png",
+  image: "/product_126.webp",
   productName: "Heavy Duty Gym Gloves",
   category: "Gym Gloves",
   mainCategory: "Sports",
@@ -2180,7 +2180,7 @@ options: {
 },
 {
   id: 127,
-  image: "/product_127.png",
+  image: "/product_127.webp",
   productName: "Badminton Racket Set",
   category: "Badminton Racket",
   mainCategory: "Sports",
@@ -2193,7 +2193,7 @@ options: {
 },
 {
   id: 128,
-  image: "/product_128.png",
+  image: "/product_128.webp",
   productName: "Table Tennis Bat Set",
   category: "Table Tennis",
   mainCategory: "Sports",
@@ -2206,7 +2206,7 @@ options: {
 },
 {
   id: 129,
-  image: "/product_129.png",
+  image: "/product_129.webp",
   productName: "Resistance Bands Kit",
   category: "Resistance Bands",
   mainCategory: "Sports",
@@ -2219,7 +2219,7 @@ options: {
 },
 {
   id: 130,
-  image: "/product_130.png",
+  image: "/product_130.webp",
   productName: "Gym Training Bench",
   category: "Gym Bench",
   mainCategory: "Sports",
@@ -2232,7 +2232,7 @@ options: {
 },
 {
   id: 131,
-  image: "/product_131.png",
+  image: "/product_131.webp",
   productName: "Sports Water Bottle",
   category: "Sports Bottle",
   mainCategory: "Sports",
@@ -2244,7 +2244,7 @@ options: {
 },
 {
   id: 132,
-  image: "/product_132.png",
+  image: "/product_132.webp",
   productName: "Football Training Cones",
   category: "Training Cones",
   mainCategory: "Sports",
@@ -2257,7 +2257,7 @@ options: {
 },
 {
   id: 133,
-  image: "/product_133.png",
+  image: "/product_133.webp",
   productName: "Cycling Safety Helmet",
   category: "Cycling Helmet",
   mainCategory: "Sports",
@@ -2269,7 +2269,7 @@ options: {
 },
 {
   id: 134,
-  image: "/product_134.png",
+  image: "/product_134.webp",
   productName: "Outdoor Camping Tent",
   category: "Camping Tent",
   mainCategory: "Sports",
@@ -2281,7 +2281,7 @@ options: {
 },
 {
   id: 135,
-  image: "/product_135.png",
+  image: "/product_135.webp",
   productName: "Fitness Exercise Ball",
   category: "Exercise Ball",
   mainCategory: "Sports",
@@ -2293,7 +2293,7 @@ options: {
 },
 {
   id: 136,
-  image: "/product_136.png",
+  image: "/product_136.webp",
   productName: "Sports Ankle Support",
   category: "Ankle Support",
   mainCategory: "Sports",
@@ -2305,7 +2305,7 @@ options: {
 },
 {
   id: 137,
-  image: "/product_137.png",
+  image: "/product_137.webp",
   productName: "Cricket Batting Gloves",
   category: "Batting Gloves",
   mainCategory: "Sports",
@@ -2317,7 +2317,7 @@ options: {
 },
 {
   id: 138,
-  image: "/product_138.png",
+  image: "/product_138.webp",
   productName: "Sports Training Ladder",
   category: "Training Ladder",
   mainCategory: "Sports",
@@ -2330,7 +2330,7 @@ options: {
 },
 {
   id: 139,
-  image: "/product_139.png",
+  image: "/product_139.webp",
   productName: "Portable Basketball Hoop",
   category: "Basketball Hoop",
   mainCategory: "Sports",
@@ -2344,7 +2344,7 @@ options: {
 },
 {
   id: 140,
-  image: "/product_140.png",
+  image: "/product_140.webp",
   productName: "Professional Boxing Gloves",
   category: "Boxing Gloves",
   mainCategory: "Sports",
@@ -2358,7 +2358,7 @@ options: {
 //   // ================= ACCESSORIES =================
 {
   id: 141,
-  image: "/product_141.png",
+  image: "/product_141.webp",
   productName: "boAt Wave Call Smartwatch",
   category: "Smart Watch",
   mainCategory: "Accessories",
@@ -2371,7 +2371,7 @@ options: {
 },
 {
   id: 142,
-  image: "/product_142.png",
+  image: "/product_142.webp",
   productName: "Classic Leather Belt",
   category: "Belt",
   mainCategory: "Accessories",
@@ -2384,7 +2384,7 @@ options: {
 },
 {
   id: 143,
-  image: "/product_143.png",
+  image: "/product_143.webp",
   productName: "Polarized Black Sunglasses",
   category: "Sunglasses",
   mainCategory: "Accessories",
@@ -2396,7 +2396,7 @@ options: {
 },
 {
   id: 144,
-  image: "/product_144.png",
+  image: "/product_144.webp",
   productName: "Water Resistant Backpack",
   category: "Backpack",
   mainCategory: "Accessories",
@@ -2408,7 +2408,7 @@ options: {
 },
 {
   id: 145,
-  image: "/product_145.png",
+  image: "/product_145.webp",
   productName: "Minimal Analog Wrist Watch",
   category: "Analog Watch",
   mainCategory: "Accessories",
@@ -2420,7 +2420,7 @@ options: {
 },
 {
   id: 146,
-  image: "/product_146.png",
+  image: "/product_146.webp",
   productName: "Travel Organizer Pouch",
   category: "Travel Pouch",
   mainCategory: "Accessories",
@@ -2432,7 +2432,7 @@ options: {
 },
 {
   id: 147,
-  image: "/product_147.png",
+  image: "/product_147.webp",
   productName: "Premium Card Holder",
   category: "Card Holder",
   mainCategory: "Accessories",
@@ -2444,7 +2444,7 @@ options: {
 },
 {
   id: 148,
-  image: "/product_148.png",
+  image: "/product_148.webp",
   productName: "Stylish Hair Claw Clips",
   category: "Hair Clips",
   mainCategory: "Accessories",
@@ -2456,7 +2456,7 @@ options: {
 },
 {
   id: 149,
-  image: "/product_149.png",
+  image: "/product_149.webp",
   productName: "Women's Pearl Necklace",
   category: "Necklace",
   mainCategory: "Accessories",
@@ -2468,7 +2468,7 @@ options: {
 },
 {
   id: 150,
-  image: "/product_150.png",
+  image: "/product_150.webp",
   productName: "Elegant Hoop Earrings",
   category: "Earrings",
   mainCategory: "Accessories",
@@ -2480,7 +2480,7 @@ options: {
 },
 {
   id: 151,
-  image: "/product_151.png",
+  image: "/product_151.webp",
   productName: "Adjustable Phone Stand",
   category: "Phone Stand",
   mainCategory: "Accessories",
@@ -2492,7 +2492,7 @@ options: {
 },
 {
   id: 152,
-  image: "/product_152.png",
+  image: "/product_152.webp",
   productName: "Laptop Sleeve Bag",
   category: "Laptop Bag",
   mainCategory: "Accessories",
@@ -2506,7 +2506,7 @@ options: {
 },
 {
   id: 153,
-  image: "/product_153.png",
+  image: "/product_153.webp",
   productName: "Multi Purpose Keychain",
   category: "Keychain",
   mainCategory: "Accessories",
@@ -2518,7 +2518,7 @@ options: {
 },
 {
   id: 154,
-  image: "/product_154.png",
+  image: "/product_154.webp",
   productName: "Travel Neck Pillow",
   category: "Travel Pillow",
   mainCategory: "Accessories",
@@ -2531,7 +2531,7 @@ options: {
 },
 {
   id: 155,
-  image: "/product_155.png",
+  image: "/product_155.webp",
   productName: "Fashionable Hair Band",
   category: "Hair Band",
   mainCategory: "Accessories",
@@ -2543,7 +2543,7 @@ options: {
 },
 {
   id: 156,
-  image: "/product_156.png",
+  image: "/product_156.webp",
   productName: "Classic Cotton Scarf",
   category: "Scarf",
   mainCategory: "Accessories",
@@ -2555,7 +2555,7 @@ options: {
 },
 {
   id: 157,
-  image: "/product_157.png",
+  image: "/product_157.webp",
   productName: "Premium Leather Bracelet",
   category: "Bracelet",
   mainCategory: "Accessories",
@@ -2567,7 +2567,7 @@ options: {
 },
 {
   id: 158,
-  image: "/product_158.png",
+  image: "/product_158.webp",
   productName: "Compact Travel Umbrella",
   category: "Umbrella",
   mainCategory: "Accessories",
@@ -2579,7 +2579,7 @@ options: {
 },
 {
   id: 159,
-  image: "/product_159.png",
+  image: "/product_159.webp",
   productName: "Reusable Shopping Tote Bag",
   category: "Tote Bag",
   mainCategory: "Accessories",
@@ -2592,7 +2592,7 @@ options: {
 },
 {
   id: 160,
-  image: "product_160.png",
+  image: "/product_160.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   price: 899,
@@ -2606,7 +2606,7 @@ options: {
 },
 {
   id: 161,
-  image: "Nike_1.png",
+  image: "/Nike_1.webp",
   productName: "Nike Swoosh Logo T-Shirt",
       mainCategory: "Men",
   category: "T-Shirts",
@@ -2620,7 +2620,7 @@ options: {
 },
 {
   id: 162,
-  image: "Nike_2.png",
+  image: "/Nike_2.webp",
   productName: "Nike Swoosh Black Hoodie",
       mainCategory: "Men",
   category: "Hoodies",
@@ -2634,7 +2634,7 @@ options: {
 },
 {
   id: 163,
-  image: "Nike_3.png",
+  image: "/Nike_3.webp",
   productName: "Nike Grey Zip-Up Hoodie",
   category: "Hoodies",
   price: 2799,
@@ -2648,7 +2648,7 @@ options: {
 },
 {
   id: 164,
-  image: "Nike_4.png",
+  image: "/Nike_4.webp",
   productName: "Nike Swoosh Jogger Pants",
   category: "Track Pants",
       mainCategory: "Men",
@@ -2662,7 +2662,7 @@ options: {
 },
 {
   id: 165,
-  image: "Nike_5.png",
+  image: "/Nike_5.webp",
   productName: "Nike Air Force Style White Sneakers",
   category: "Shoes",
   mainCategory: "Sports",
@@ -2676,7 +2676,7 @@ options: {
 },
 {
   id: 166,
-  image: "Nike_6.png",
+  image: "/Nike_6.webp",
   productName: "Nike Black Running Sneakers",
   category: "Shoes",
   price: 4499,
@@ -2690,7 +2690,7 @@ options: {
 },
 {
   id: 167,
-  image: "Nike_7.png",
+  image: "/Nike_7.webp",
   productName: "Nike White Swoosh Baseball Cap",
   category: "Caps",
     mainCategory: "Sports",
@@ -2704,7 +2704,7 @@ options: {
 },
 {
   id: 168,
-  image: "Nike_8.png",
+  image: "/Nike_8.webp",
   productName: "Nike Black Sports Backpack",
   category: "Bags",
   price: 1999,
@@ -2718,7 +2718,7 @@ options: {
 },
 {
   id: 169,
-  image: "Nike_9.png",
+  image: "/Nike_9.webp",
   productName: "Nike Swoosh Crew Socks",
   category: "Socks",
     mainCategory: "Sports",
@@ -2732,7 +2732,7 @@ options: {
 },
 {
   id: 170,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
   productName: "Nike Sports Duffel Bag",
   category: "Bags",
     mainCategory: "Sports",
@@ -2746,7 +2746,7 @@ options: {
 },
 {
     id: 171,
-  image: "AdidasOne.png",
+  image: "/AdidasOne.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   price: 899,
@@ -2759,7 +2759,7 @@ options: {
 },
 {
     id: 172,
-  image: "AdidasTwo.png",
+  image: "/AdidasTwo.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   price: 899,
@@ -2772,7 +2772,7 @@ options: {
 },
 {
     id: 173,
-  image: "AdidasThree.png",
+  image: "/AdidasThree.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
       tag: "NewArrivals",
@@ -2785,7 +2785,7 @@ options: {
 },
 {
     id: 174,
-  image: "AdidasFour.png",
+  image: "/AdidasFour.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   price: 899,
@@ -2798,7 +2798,7 @@ options: {
 },
 {
     id: 175,
-  image: "AdidasFifth.png",
+  image: "/AdidasFifth.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   price: 899,
@@ -2811,7 +2811,7 @@ options: {
 },
 {
     id: 176,
-  image: "AdidasSixth.png",
+  image: "/AdidasSixth.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   price: 899,
@@ -2824,7 +2824,7 @@ options: {
 },
 {
     id: 177,
-  image: "AdidasSeventh.png",
+  image: "/AdidasSeventh.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   price: 899,
@@ -2837,7 +2837,7 @@ options: {
 },
 {
     id: 178,
-  image: "AdidasEigth.png",
+  image: "/AdidasEigth.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
       tag: "NewArrivals",
@@ -2850,7 +2850,7 @@ options: {
 },
 {
     id: 179,
-  image: "AdidasNinth.png",
+  image: "/AdidasNinth.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   price: 899,
@@ -2863,7 +2863,7 @@ options: {
 },
 {
     id: 180,
-  image: "AdidasTenth.png",
+  image: "/AdidasTenth.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   price: 899,
@@ -2876,7 +2876,7 @@ options: {
 },
 {
     id: 181,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
       tag: "NewArrivals",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
@@ -2890,7 +2890,7 @@ options: {
 },
 {
     id: 182,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   mainCategory: "Accessories",
@@ -2904,7 +2904,7 @@ options: {
 },
 {
     id: 183,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   mainCategory: "Accessories",
@@ -2918,7 +2918,7 @@ options: {
 },
 {
     id: 184,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   mainCategory: "Accessories",
@@ -2932,7 +2932,7 @@ options: {
 },
 {
     id: 185,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   mainCategory: "Accessories",
@@ -2946,7 +2946,7 @@ options: {
 },
 {
     id: 186,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   mainCategory: "Accessories",
@@ -2960,7 +2960,7 @@ options: {
 },
 {
     id: 187,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   mainCategory: "Accessories",
@@ -2974,7 +2974,7 @@ options: {
 },
 {
     id: 188,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   mainCategory: "Accessories",
@@ -2988,7 +2988,7 @@ options: {
 },
 {
     id: 189,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   mainCategory: "Accessories",
@@ -3002,7 +3002,7 @@ options: {
 },
 {
     id: 190,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   mainCategory: "Accessories",
@@ -3016,7 +3016,7 @@ options: {
 },
 {
     id: 191,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   mainCategory: "Accessories",
@@ -3030,7 +3030,7 @@ options: {
 },
 {
     id: 192,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   mainCategory: "Accessories",
@@ -3044,7 +3044,7 @@ options: {
 },
 {
     id: 193,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   mainCategory: "Accessories",
@@ -3058,7 +3058,7 @@ options: {
 },
 {
     id: 194,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   mainCategory: "Accessories",
@@ -3072,7 +3072,7 @@ options: {
 },
 {
     id: 195,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   mainCategory: "Accessories",
@@ -3086,7 +3086,7 @@ options: {
 },
 {
     id: 196,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   mainCategory: "Accessories",
@@ -3100,7 +3100,7 @@ options: {
 },
 {
     id: 197,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   mainCategory: "Accessories",
@@ -3114,7 +3114,7 @@ options: {
 },
 {
     id: 198,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   mainCategory: "Accessories",
@@ -3128,7 +3128,7 @@ options: {
 },
 {
     id: 199,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   mainCategory: "Accessories",
@@ -3142,7 +3142,7 @@ options: {
 },
 {
     id: 200,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   mainCategory: "Accessories",
@@ -3156,7 +3156,7 @@ options: {
 },
 {
     id: 201,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   mainCategory: "Accessories",
@@ -3170,7 +3170,7 @@ options: {
 },
 {
     id: 202,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   mainCategory: "Accessories",
@@ -3184,7 +3184,7 @@ options: {
 },
 {
     id: 203,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   mainCategory: "Accessories",
@@ -3197,7 +3197,7 @@ options: {
   isWhislist: false,
 },{
     id: 204,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   mainCategory: "Accessories",
@@ -3211,7 +3211,7 @@ options: {
 },
 {
     id: 205,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   mainCategory: "Accessories",
@@ -3224,7 +3224,7 @@ options: {
   isWhislist: false,
 },{
     id: 206,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   mainCategory: "Accessories",
@@ -3238,7 +3238,7 @@ options: {
 },
 {
     id: 207,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   mainCategory: "Accessories",
@@ -3252,7 +3252,7 @@ options: {
 },
 {
     id: 208,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
       tag: "NewArrivals",
@@ -3266,7 +3266,7 @@ options: {
 },
 {
     id: 209,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   mainCategory: "Accessories",
@@ -3280,7 +3280,7 @@ options: {
 },
 {
     id: 210,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   mainCategory: "Accessories",
@@ -3294,7 +3294,7 @@ options: {
 },
 {
     id: 211,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   mainCategory: "Accessories",
@@ -3308,7 +3308,7 @@ options: {
 },
 {
     id: 212,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   mainCategory: "Accessories",
@@ -3322,7 +3322,7 @@ options: {
 },
 {
     id: 213,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   mainCategory: "Accessories",
@@ -3336,7 +3336,7 @@ options: {
 },
 {
     id: 214,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   mainCategory: "Accessories",
@@ -3350,7 +3350,7 @@ options: {
 },
 {
     id: 215,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   mainCategory: "Accessories",
@@ -3364,7 +3364,7 @@ options: {
 },
 {
     id: 216,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   mainCategory: "Accessories",
@@ -3378,7 +3378,7 @@ options: {
 },
 {
     id: 217,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   mainCategory: "Accessories",
@@ -3392,7 +3392,7 @@ options: {
 },
 {
     id: 218,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   mainCategory: "Accessories",
@@ -3406,7 +3406,7 @@ options: {
 },
 {
     id: 219,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   mainCategory: "Accessories",
@@ -3420,7 +3420,7 @@ options: {
 },
 {
     id: 220,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   mainCategory: "Accessories",
@@ -3434,7 +3434,7 @@ options: {
 },
 {
     id: 221,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   mainCategory: "Accessories",
@@ -3448,7 +3448,7 @@ options: {
 },
 {
     id: 222,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   mainCategory: "Accessories",
@@ -3462,7 +3462,7 @@ options: {
 },
 {
     id: 223,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
       tag: "NewArrivals",
@@ -3476,7 +3476,7 @@ options: {
 },
 {
     id: 224,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   mainCategory: "Accessories",
@@ -3490,7 +3490,7 @@ options: {
 },
 {
     id: 225,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   mainCategory: "Accessories",
@@ -3504,7 +3504,7 @@ options: {
 },
 {
     id: 226,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   mainCategory: "Accessories",
@@ -3518,7 +3518,7 @@ options: {
 },
 {
     id: 227,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   mainCategory: "Accessories",
@@ -3532,7 +3532,7 @@ options: {
 },
 {
     id: 228,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   mainCategory: "Accessories",
@@ -3546,7 +3546,7 @@ options: {
 },
 {
     id: 229,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   mainCategory: "Accessories",
@@ -3560,7 +3560,7 @@ options: {
 },
 {
     id: 230,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   mainCategory: "Accessories",
@@ -3574,7 +3574,7 @@ options: {
 },
 {
     id: 231,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   mainCategory: "Accessories",
@@ -3588,7 +3588,7 @@ options: {
 },
 {
     id: 232,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   mainCategory: "Accessories",
@@ -3602,7 +3602,7 @@ options: {
 },
 {
     id: 233,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   mainCategory: "Accessories",
@@ -3616,7 +3616,7 @@ options: {
 },
 {
     id: 234,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   mainCategory: "Accessories",
@@ -3630,7 +3630,7 @@ options: {
 },
 {
     id: 235,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   mainCategory: "Accessories",
@@ -3644,7 +3644,7 @@ options: {
 },
 {
     id: 236,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   mainCategory: "Accessories",
@@ -3658,7 +3658,7 @@ options: {
 },
 {
     id: 237,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   mainCategory: "Accessories",
@@ -3672,7 +3672,7 @@ options: {
 },
 {
     id: 238,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   mainCategory: "Accessories",
@@ -3686,7 +3686,7 @@ options: {
 },
 {
     id: 239,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   mainCategory: "Accessories",
@@ -3700,7 +3700,7 @@ options: {
 },
 {
     id: 240,
-  image: "Nike_10.png",
+  image: "/Nike_10.webp",
   productName: "Wireless Charging Pad",
   category: "Charging Pad",
   mainCategory: "Accessories",

@@ -18,7 +18,7 @@ return(
     </div>
 
     <div className={` ${Style.AdminProfile} d-flex align-items-center gap-lg-2 cursor-pointer`}>
-         <img src="https://i.pravatar.cc/40" alt="Admin" />
+         <img src="https://i.pravatar.cc/40" alt="Admin" loading="lazy" decoding="async" />
          <span className={Style.AdminName}>Admin</span>
             <i className="fa-solid fa-chevron-down"></i>
     </div>

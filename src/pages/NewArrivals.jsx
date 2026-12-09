@@ -5,7 +5,7 @@ import NewArrivalsProducts from "../Shops/NewArrivals/NewArrivalsProducts/NewArr
 import Row from 'react-bootstrap/Row';
 import Col from 'react-bootstrap/Col';
 import Style from './Shop.module.css'
-import { useState } from "react";
+import { useMemo, useState } from "react";
 import { AllProducts } from "../data";
 
 
@@ -16,6 +16,7 @@ const [newArrivalMinPrice, setNewArrivalMinPrice] = useState(0);
 const [newArrivalBrand, setNewArrivalBrand] = useState("");
 const maxPrice = 5000;
 
+const priceFilteredProducts = useMemo(() => {
 const newArrivalsProducts = AllProducts.filter((product ) => product.tag === "NewArrivals");
 const CategoryFilteredProducts = newArrivalsProducts.filter((product) => {
   if(newArrivalCategory === ""){
@@ -25,11 +26,12 @@ const CategoryFilteredProducts = newArrivalsProducts.filter((product) => {
     product.mainCategory?.toLowerCase() === newArrivalCategory.toLowerCase());
 })
 
-const priceFilteredProducts =  CategoryFilteredProducts.filter((product) => (
+return CategoryFilteredProducts.filter((product) => (
   product.price >= newArrivalMinPrice && product.price <= maxPrice)).filter((product) => (
       newArrivalBrand === "" ||
       product.brand?.toLowerCase() === newArrivalBrand.toLowerCase()
-    ))
+    ));
+}, [newArrivalCategory, newArrivalMinPrice, newArrivalBrand]);
 
 return(
     <>

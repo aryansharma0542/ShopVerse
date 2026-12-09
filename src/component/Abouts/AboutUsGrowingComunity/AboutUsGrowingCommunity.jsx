@@ -1,14 +1,14 @@
 import Style from '../AboutUsGrowingComunity/AboutUsGrowingCommunity.module.css'
 import Row from 'react-bootstrap/Row';
 import Col from 'react-bootstrap/Col';
-import ImageFive from '../../../assets/6437c161-ae4b-473a-a25b-60776b91477c.png'
+import ImageFive from '../../../assets/6437c161-ae4b-473a-a25b-60776b91477c.webp'
 function AboutUsGrowingCommunity(){
 return(
 <div className={Style.containerThree}>
 <Row className='d-flex align-items-center'>
 <Col lg={6} md={12} className='mb-3  mb-md-4 mb-lg-0'>
 <div>
-<img src={ImageFive} className={Style.BoxShopVerse} alt="" />
+<img src={ImageFive} className={Style.BoxShopVerse} alt="" loading="lazy" decoding="async" />
 </div>
 </Col>
 <Col lg={6} md={12} className={`pe-lg-2 mb-3 mb-md-4 mb-md-0 mb-lg-0`}>

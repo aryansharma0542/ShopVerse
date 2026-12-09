@@ -3,7 +3,7 @@ import Style from './LeftPanel.module.css'
 function LeftPanel({ title, description, backgroundImage}) {
 return (
 <div className={` ${Style.LeftContent}`}>
-<img src={backgroundImage} className={Style.backgroundImage} alt="" />
+<img src={backgroundImage} className={Style.backgroundImage} alt="" decoding="async" />
 <div className={`${Style.CardLeft}`}>
 <h3 className={Style.ShopVerse}><i class={`fa-solid fa-bag-shopping ${Style.ShoppingBag}`}></i> Shop<span className={Style.Verse}>Verse</span></h3>
 <ul className="d-flex list-unstyled gap-4 mb-md-2 text-secondary">
